@@ -6,13 +6,15 @@
 \usepackage{amsmath,amssymb,amsfonts,amsthm}
 \usepackage{booktabs}
 \usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{makecell}
 \usepackage{geometry}
 \usepackage{graphicx}
-\usepackage{hyperref}
 \usepackage{xcolor}
 \usepackage{float}
 \usepackage{listings}
 \usepackage{cite}
+\usepackage{hyperref}
 
 \geometry{
     top=2.5cm,
@@ -88,7 +90,7 @@ Thay vì giải bài toán tổ hợp rời rạc, chúng tôi mô hình hóa li
 \end{equation}
 trong đó $p_{\text{high}}(u \to v)$ là xác suất liên kết hoạt động ở chế độ High-Bandwidth.
 
-\subsection{Giải thuật Phân cụm 1D K-Means Toàn Cục Tối Ưu ($O(N \log N)$)}
+\subsection{Giải thuật Phân cụm 1D K-Means Toàn Cục Tối Ưu \texorpdfstring{($O(N \log N)$)}{(O(N log N))}}
 Đối với mỗi cạnh liên kết có tập mẫu trễ thực nghiệm $\mathcal{D}(u \to v) = \{x_1, x_2, \dots, x_N\}$, thuật toán sắp xếp mảng tăng dần và sử dụng mảng tích lũy (\textit{Prefix Sums}):
 \begin{equation}
     S_k = \sum_{i=1}^k x_i, \quad S_N = \sum_{i=1}^N x_i
@@ -106,7 +108,7 @@ Khi đó, các tham số được trích xuất hoàn toàn tất định và ch
 Để loại bỏ trễ hàng đợi đơn luồng tại tầng ứng dụng của Bitcoin Core, mã nguồn C++ của Probe node được vá trực tiếp tại:
 \begin{itemize}
     \item \texttt{src/init.cpp}: Bổ sung cờ khởi động \texttt{-txprobedisableblockrelay} nhằm biến Probe thành một máy đo hoàn toàn thụ động (không phát tán ngược block làm nhiễu sóng mạng).
-    \item \texttt{src/net\_processing.cpp}: Hàm \texttt{TxProbeLog} ghi nhận trực tiếp biến \texttt{time\_received} lấy từ \texttt{ThreadSocketHandler} (Layer 1 kernel buffer) thay cho \texttt{std::chrono::system\_clock::now()} tại \texttt{ProcessMessage} (Layer 2). Kết quả: Độ trễ trôi ngẫu nhiên tối đa giảm ngoạn mục từ $56.69\text{ ms}$ xuống chỉ còn $7.16\text{ ms}$ (median giảm từ $5.53\text{ ms}$ xuống $0.75\text{ ms}$).
+    \item \texttt{src/net\_processing.cpp}: Hàm \texttt{TxProbeLog} ghi nhận trực tiếp biến \texttt{time\_received} lấy từ \texttt{ThreadSocketHandler} (Layer 1 kernel buffer) thay cho hàm\\ \texttt{std::chrono::system\_clock::now()} tại \texttt{ProcessMessage} (Layer 2). Kết quả: Độ trễ trôi ngẫu nhiên tối đa giảm ngoạn mục từ $56.69\text{ ms}$ xuống chỉ còn $7.16\text{ ms}$ (median giảm từ $5.53\text{ ms}$ xuống $0.75\text{ ms}$).
 \end{itemize}
 
 ---
@@ -124,7 +126,7 @@ Mạng lưới $1.000$ nodes với $4.005$ cạnh có hướng trọng số $d_{
     Toàn bộ ma trận $1.000 \times 1.000$ được tiền tính toán chỉ trong \textbf{$219\text{ ms}$ đến $230\text{ ms}$}.
 \end{itemize}
 
-\subsection{Nghiệm Đóng OLS cho Thời Điểm Phát Sóng $t_0^*(s)$}
+\subsection{Nghiệm Đóng OLS cho Thời Điểm Phát Sóng \texorpdfstring{$t_0^*(s)$}{t0*(s)}}
 Tại thời điểm snapshot $T_{\text{snap}}$, mạng được phân tách thành tập đã quan sát $\mathcal{O}$ ($u \in \mathcal{O}$ có mốc thời gian nhận $T_{\text{obs}}(u)$) và tập chưa quan sát $\mathcal{U}$ ($v \in \mathcal{U}$ chưa nhận được khối).
 
 Với mỗi ứng viên nguồn $s \in V$, thời điểm phát sóng tối ưu bình phương tối thiểu (\textit{Ordinary Least Squares -- OLS}) được giải dưới dạng nghiệm đóng giải tích tức thời:
@@ -154,15 +156,20 @@ Nhờ cài đặt vector hóa thuần túy trên NumPy, thời gian suy luận �
 \caption{Đối chuẩn Hiệu năng Định vị: Probe P2P Soft Delays vs. RPC Soft Delays vs. RPC Raw}
 \label{tab:fair_comparison}
 \vspace{2mm}
-\begin{tabular}{lcccc}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xcccc}
 \toprule
-\textbf{Phương Pháp \& Mô Hình Độ Trễ} & \textbf{Top-1 Hit} & \textbf{Top-3 Hit} & \textbf{Sai số Hop} & \textbf{Masked Seeder Top-1} \\
+\textbf{Phương Pháp \& Mô Hình Độ Trễ} & 
+\makecell{\textbf{Top-1}\\\textbf{Hit}} & 
+\makecell{\textbf{Top-3}\\\textbf{Hit}} & 
+\makecell{\textbf{Sai số}\\\textbf{Hop}} & 
+\makecell{\textbf{Masked Seeder}\\\textbf{Top-1}} \\
 \midrule
 \textbf{1. Probe P2P + Soft Delays (Đề xuất)} & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} & \textbf{100.0\%} \\
 2. RPC Oracle + Soft Delays & 66.67\% & 91.67\% & 0.67 & 66.67\% \\
 3. RPC Oracle Thô (Min Delays -- Cũ) & 0.00\% & 0.00\% & 3.17 & 0.00\% \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table}
 
 \noindent \textbf{Nhận xét cốt lõi}:
@@ -189,16 +196,21 @@ Chúng tôi kiểm thử giải thuật trên 4 hình thái nút mạng hoàn to
 \caption{Độ nhạy định vị theo Hình thái Nút Nguồn}
 \label{tab:source_diversity}
 \vspace{2mm}
-\begin{tabular}{lcccc}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xcccc}
 \toprule
-\textbf{Vị trí Nguồn Phát} & \textbf{Bậc kết nối} & \textbf{Top-1 Hit Rate} & \textbf{Top-3 Hit Rate} & \textbf{Sai số Hop} \\
+\textbf{Vị trí Nguồn Phát} & 
+\makecell{\textbf{Bậc}\\\textbf{kết nối}} & 
+\makecell{\textbf{Top-1}\\\textbf{Hit Rate}} & 
+\makecell{\textbf{Top-3}\\\textbf{Hit Rate}} & 
+\makecell{\textbf{Sai số}\\\textbf{Hop}} \\
 \midrule
 Live Forker (Node 2) & 8 & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} \\
 Core Hub (Node 864) & 15 & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} \\
 Leaf Node (Node 254) & 6 & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} \\
 Bridge Node (Node 299) & 8 & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table}
 
 \noindent \textbf{Kết luận}: Giải thuật hoàn toàn vô thiên vị (\textit{unbiased}), định vị chính xác $100\%$ không phụ thuộc vào vị trí hình học hay số lượng kết nối của kẻ phát tán.
@@ -211,9 +223,14 @@ Trong thực tế, node Probe không có đồ thị lý tưởng $G_{\text{GT}}
 \caption{Khả năng Chống chịu Sai số Đồ thị của Mô hình Soft Delays}
 \label{tab:topology_resilience}
 \vspace{2mm}
-\begin{tabular}{lcccc}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xcccc}
 \toprule
-\textbf{Kịch Bản Đồ Thị Mạng} & \textbf{Top-1 Hit} & \textbf{Top-3 Hit} & \textbf{Sai số Hop} & \textbf{Masked Top-1} \\
+\textbf{Kịch Bản Đồ Thị Mạng} & 
+\makecell{\textbf{Top-1}\\\textbf{Hit}} & 
+\makecell{\textbf{Top-3}\\\textbf{Hit}} & 
+\makecell{\textbf{Sai số}\\\textbf{Hop}} & 
+\makecell{\textbf{Masked}\\\textbf{Top-1}} \\
 \midrule
 Đồ thị Chuẩn ($G_{\text{GT}}$ -- 4.005 cạnh) & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} & \textbf{100.0\%} \\
 \textbf{Tô-pô Suy Diễn TxProbe ($G_{\text{inf}}$)} & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} & \textbf{100.0\%} \\
@@ -223,7 +240,7 @@ Xóa ngẫu nhiên $20\%$ số cạnh & \textbf{100.0\%} & \textbf{100.0\%} & \t
 Thêm ngẫu nhiên $5\%$ cạnh ảo (Đoán thừa) & 62.50\% & \textbf{100.0\%} & 0.38 & 62.50\% \\
 Thêm ngẫu nhiên $10\%$ cạnh ảo & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} & \textbf{100.0\%} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table}
 
 \noindent \textbf{Kết luận}: Thuật toán duy trì tỷ lệ chính xác $100\%$ ngay cả khi mất tới $20\%$ số cạnh hoặc chạy trực tiếp trên tô-pô suy diễn $G_{\text{inf}}$ do hệ thống TxProbe xây dựng.
@@ -236,9 +253,14 @@ Mô phỏng trường hợp Probe nắm toàn bộ cấu trúc tô-pô mạng $G
 \caption{Hiệu năng Định vị theo Tỷ lệ Thu nhận Timestamp của Probe}
 \label{tab:monitoring_coverage}
 \vspace{2mm}
-\begin{tabular}{ccccc}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{cccc>{\raggedright\arraybackslash}X}
 \toprule
-\textbf{Tỷ lệ Node có Timestamp} & \textbf{Top-1 Hit} & \textbf{Top-3 Hit} & \textbf{Sai số Hop} & \textbf{Trạng thái Nhận diện} \\
+\makecell{\textbf{Tỷ lệ Node}\\\textbf{có Timestamp}} & 
+\makecell{\textbf{Top-1}\\\textbf{Hit}} & 
+\makecell{\textbf{Top-3}\\\textbf{Hit}} & 
+\makecell{\textbf{Sai số}\\\textbf{Hop}} & 
+\textbf{Trạng thái Nhận diện} \\
 \midrule
 5\% (50 nodes) & 0.00\% & 0.00\% & 3.11 & Thiếu dữ liệu quan sát \\
 10\% (100 nodes) & 0.00\% & 22.22\% & 3.22 & Chưa đủ điểm giao thoa sóng \\
@@ -249,7 +271,7 @@ Mô phỏng trường hợp Probe nắm toàn bộ cấu trúc tô-pô mạng $G
 \textbf{90\% (900 nodes)} & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} & \textbf{Top-1 đạt tuyệt đối 100\%} \\
 \textbf{100\% (Toàn mạng)} & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} & \textbf{Top-1 đạt tuyệt đối 100\%} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table}
 
 \noindent \textbf{Quy luật thực tiễn}:
@@ -267,9 +289,14 @@ Thêm nhiễu phân phối chuẩn $T_{\text{obs}}' = T_{\text{obs}} + \epsilon_
 \caption{Khả năng Triệt tiêu Nhiễu Đồng hồ của Nghiệm Đóng OLS}
 \label{tab:clock_jitter}
 \vspace{2mm}
-\begin{tabular}{ccccc}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{*{5}{>{\centering\arraybackslash}X}}
 \toprule
-\textbf{Độ lệch chuẩn $\sigma$ (ms)} & \textbf{Top-1 Hit Rate} & \textbf{Top-3 Hit Rate} & \textbf{Sai số Hop} & \textbf{Độ suy giảm} \\
+\makecell{\textbf{Độ lệch chuẩn}\\\boldmath$\sigma$\textbf{ (ms)}} & 
+\makecell{\textbf{Top-1}\\\textbf{Hit Rate}} & 
+\makecell{\textbf{Top-3}\\\textbf{Hit Rate}} & 
+\makecell{\textbf{Sai số}\\\textbf{Hop}} & 
+\makecell{\textbf{Độ suy}\\\textbf{giảm}} \\
 \midrule
 $\sigma = 0\text{ ms}$ (Chuẩn) & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} & $0.0\%$ \\
 $\sigma = 2\text{ ms}$ & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} & $0.0\%$ \\
@@ -277,7 +304,7 @@ $\sigma = 5\text{ ms}$ & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} & $
 $\sigma = 10\text{ ms}$ & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} & $0.0\%$ \\
 $\sigma = 20\text{ ms}$ & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.00} & $0.0\%$ \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table}
 
 \noindent \textbf{Chứng minh Toán học về Tính Miễn Nhiễm Nhiễu}:
