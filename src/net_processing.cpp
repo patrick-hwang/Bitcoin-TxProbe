@@ -1554,19 +1554,33 @@ void PeerManagerImpl::FindNextBlocks(std::vector<const CBlockIndex*>& vBlocks, c
 
 
 static Mutex g_txprobe_log_mutex;
-static void TxProbeLog(const std::string& msg)
-{
-    LOCK(g_txprobe_log_mutex);
-    std::string filename = gArgs.GetArg("-txprobelogfile", "txprobe.log");
+static FILE* g_txprobe_log_file GUARDED_BY(g_txprobe_log_mutex) = nullptr;
 
-    FILE* f = std::fopen(filename.c_str(), "a");
-    if (f) {
-        auto now = std::chrono::system_clock::now();
-        int64_t now_ms = std::chrono::duration_cast<std::chrono::milliseconds>(now.time_since_epoch()).count();
-        std::fprintf(f, "[%ld] %s\n", now_ms, msg.c_str());
-        std::fflush(f);
-        std::fclose(f);
+static void TxProbeLog(const std::string& msg, std::chrono::microseconds time_received = std::chrono::microseconds{0})
+{
+    if (!gArgs.IsArgSet("-txprobelogfile")) return;
+    LOCK(g_txprobe_log_mutex);
+    if (!g_txprobe_log_file) {
+        std::string filename = gArgs.GetArg("-txprobelogfile", "txprobe.log");
+        g_txprobe_log_file = std::fopen(filename.c_str(), "a");
     }
+    if (g_txprobe_log_file) {
+        int64_t now_ms = 0;
+        if (time_received.count() > 0) {
+            now_ms = std::chrono::duration_cast<std::chrono::milliseconds>(time_received).count();
+        } else {
+            auto now = std::chrono::system_clock::now();
+            now_ms = std::chrono::duration_cast<std::chrono::milliseconds>(now.time_since_epoch()).count();
+        }
+        std::fprintf(g_txprobe_log_file, "[%lld] %s\n", static_cast<long long>(now_ms), msg.c_str());
+        std::fflush(g_txprobe_log_file);
+    }
+}
+
+static bool IsProbeBlockRelayDisabled()
+{
+    static const bool disabled = gArgs.GetBoolArg("-txprobedisableblockrelay", gArgs.IsArgSet("-txprobelogfile"));
+    return disabled;
 }
 } // namespace
 
@@ -2157,25 +2171,27 @@ void PeerManagerImpl::NewPoWValidBlock(const CBlockIndex *pindex, const std::sha
         m_most_recent_block_txs = std::move(most_recent_block_txs);
     }
 
-    m_connman.ForEachNode([this, pindex, &lazy_ser, &hashBlock](CNode* pnode) EXCLUSIVE_LOCKS_REQUIRED(::cs_main) {
-        AssertLockHeld(::cs_main);
+    if (!IsProbeBlockRelayDisabled()) {
+        m_connman.ForEachNode([this, pindex, &lazy_ser, &hashBlock](CNode* pnode) EXCLUSIVE_LOCKS_REQUIRED(::cs_main) {
+            AssertLockHeld(::cs_main);
 
-        if (pnode->GetCommonVersion() < INVALID_CB_NO_BAN_VERSION || pnode->fDisconnect)
-            return;
-        ProcessBlockAvailability(pnode->GetId());
-        CNodeState &state = *State(pnode->GetId());
-        // If the peer has, or we announced to them the previous block already,
-        // but we don't think they have this one, go ahead and announce it
-        if (state.m_requested_hb_cmpctblocks && !PeerHasHeader(&state, pindex) && PeerHasHeader(&state, pindex->pprev)) {
+            if (pnode->GetCommonVersion() < INVALID_CB_NO_BAN_VERSION || pnode->fDisconnect)
+                return;
+            ProcessBlockAvailability(pnode->GetId());
+            CNodeState &state = *State(pnode->GetId());
+            // If the peer has, or we announced to them the previous block already,
+            // but we don't think they have this one, go ahead and announce it
+            if (state.m_requested_hb_cmpctblocks && !PeerHasHeader(&state, pindex) && PeerHasHeader(&state, pindex->pprev)) {
 
-            LogDebug(BCLog::NET, "%s sending header-and-ids %s to peer=%d\n", "PeerManager::NewPoWValidBlock",
-                    hashBlock.ToString(), pnode->GetId());
+                LogDebug(BCLog::NET, "%s sending header-and-ids %s to peer=%d\n", "PeerManager::NewPoWValidBlock",
+                        hashBlock.ToString(), pnode->GetId());
 
-            const CSerializedNetMsg& ser_cmpctblock{lazy_ser.get()};
-            PushMessage(*pnode, ser_cmpctblock.Copy());
-            state.pindexBestHeaderSent = pindex;
-        }
-    });
+                const CSerializedNetMsg& ser_cmpctblock{lazy_ser.get()};
+                PushMessage(*pnode, ser_cmpctblock.Copy());
+                state.pindexBestHeaderSent = pindex;
+            }
+        });
+    }
 }
 
 /**
@@ -2188,6 +2204,9 @@ void PeerManagerImpl::UpdatedBlockTip(const CBlockIndex *pindexNew, const CBlock
 
     // Don't relay inventory during initial block download.
     if (fInitialDownload) return;
+
+    // Passive probe node: disable automatic block announcements to avoid alerting target peers
+    if (IsProbeBlockRelayDisabled()) return;
 
     // Find the hashes of all blocks that weren't previously in the best chain.
     std::vector<uint256> vHashes;
@@ -2584,9 +2603,11 @@ void PeerManagerImpl::ProcessGetBlockData(CNode& pfrom, Peer& peer, const CInv& 
             // Send immediately. This must send even if redundant,
             // and we want it right after the last block so they don't
             // wait for other stuff first.
-            std::vector<CInv> vInv;
-            vInv.emplace_back(MSG_BLOCK, tip->GetBlockHash());
-            MakeAndPushMessage(pfrom, NetMsgType::INV, vInv);
+            if (!IsProbeBlockRelayDisabled()) {
+                std::vector<CInv> vInv;
+                vInv.emplace_back(MSG_BLOCK, tip->GetBlockHash());
+                MakeAndPushMessage(pfrom, NetMsgType::INV, vInv);
+            }
             peer.m_continuation_block.SetNull();
         }
     }
@@ -4272,6 +4293,7 @@ void PeerManagerImpl::ProcessMessage(Peer& peer, CNode& pfrom, const std::string
             }
 
             if (inv.IsMsgBlk()) {
+                TxProbeLog(strprintf("RECV_BLOCK peer=%d addr=%s type=INV hash=%s", pfrom.GetId(), pfrom.m_addr_name, inv.hash.ToString()), time_received);
                 const bool fAlreadyHave = AlreadyHaveBlock(inv.hash);
                 LogDebug(BCLog::NET, "got inv: %s  %s peer=%d\n", inv.ToString(), fAlreadyHave ? "have" : "new", pfrom.GetId());
 
@@ -4687,6 +4709,7 @@ void PeerManagerImpl::ProcessMessage(Peer& peer, CNode& pfrom, const std::string
 
         bool received_new_header = false;
         const auto blockhash = cmpctblock.header.GetHash();
+        TxProbeLog(strprintf("RECV_BLOCK peer=%d addr=%s type=CMPCTBLOCK hash=%s", pfrom.GetId(), pfrom.m_addr_name, blockhash.ToString()), time_received);
 
         {
         LOCK(cs_main);
@@ -4956,6 +4979,7 @@ void PeerManagerImpl::ProcessMessage(Peer& peer, CNode& pfrom, const std::string
         for (unsigned int n = 0; n < nCount; n++) {
             vRecv >> headers[n];
             ReadCompactSize(vRecv); // ignore tx count; assume it is 0.
+            TxProbeLog(strprintf("RECV_BLOCK peer=%d addr=%s type=HEADERS hash=%s", pfrom.GetId(), pfrom.m_addr_name, headers[n].GetHash().ToString()), time_received);
         }
 
         ProcessHeadersMessage(pfrom, peer, std::move(headers), /*via_compact_block=*/false);
@@ -4988,6 +5012,7 @@ void PeerManagerImpl::ProcessMessage(Peer& peer, CNode& pfrom, const std::string
         std::shared_ptr<CBlock> pblock = std::make_shared<CBlock>();
         vRecv >> TX_WITH_WITNESS(*pblock);
 
+        TxProbeLog(strprintf("RECV_BLOCK peer=%d addr=%s type=BLOCK hash=%s", pfrom.GetId(), pfrom.m_addr_name, pblock->GetHash().ToString()), time_received);
         LogDebug(BCLog::NET, "received block %s peer=%d\n", pblock->GetHash().ToString(), pfrom.GetId());
 
         const CBlockIndex* prev_block{WITH_LOCK(m_chainman.GetMutex(), return m_chainman.m_blockman.LookupBlockIndex(pblock->hashPrevBlock))};
@@ -5949,7 +5974,11 @@ bool PeerManagerImpl::SendMessages(CNode& node)
         //
         // Try sending block announcements via headers
         //
-        {
+        if (IsProbeBlockRelayDisabled()) {
+            LOCK(peer.m_block_inv_mutex);
+            peer.m_blocks_for_headers_relay.clear();
+            peer.m_blocks_for_inv_relay.clear();
+        } else {
             // If we have no more than MAX_BLOCKS_TO_ANNOUNCE in our
             // list of block hashes we're relaying, and our peer wants
             // headers announcements, then find the first header
@@ -6085,14 +6114,16 @@ bool PeerManagerImpl::SendMessages(CNode& node)
         std::vector<CInv> vInv;
         {
             LOCK(peer.m_block_inv_mutex);
-            vInv.reserve(std::max<size_t>(peer.m_blocks_for_inv_relay.size(), INVENTORY_BROADCAST_TARGET));
+            if (!IsProbeBlockRelayDisabled()) {
+                vInv.reserve(std::max<size_t>(peer.m_blocks_for_inv_relay.size(), INVENTORY_BROADCAST_TARGET));
 
-            // Add blocks
-            for (const uint256& hash : peer.m_blocks_for_inv_relay) {
-                vInv.emplace_back(MSG_BLOCK, hash);
-                if (vInv.size() == MAX_INV_SZ) {
-                    MakeAndPushMessage(node, NetMsgType::INV, vInv);
-                    vInv.clear();
+                // Add blocks
+                for (const uint256& hash : peer.m_blocks_for_inv_relay) {
+                    vInv.emplace_back(MSG_BLOCK, hash);
+                    if (vInv.size() == MAX_INV_SZ) {
+                        MakeAndPushMessage(node, NetMsgType::INV, vInv);
+                        vInv.clear();
+                    }
                 }
             }
             peer.m_blocks_for_inv_relay.clear();

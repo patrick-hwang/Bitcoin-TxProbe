@@ -1,0 +1,174 @@
+{
+  "step1_delay_source_comparison": {
+    "p2p_soft_delays": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "rpc_soft_delays": {
+      "top1_rate": 66.67,
+      "top3_rate": 91.67,
+      "avg_hop_error": 0.67,
+      "masked_top1_rate": 66.67
+    },
+    "rpc_raw_delays": {
+      "top1_rate": 0.0,
+      "top3_rate": 0.0,
+      "avg_hop_error": 3.17,
+      "masked_top1_rate": 0.0
+    }
+  },
+  "dimension_1_source_diversity": {
+    "live_forker_node_2": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "core_hub_node_864": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "leaf_node_254": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "bridge_node_299": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    }
+  },
+  "dimension_2_topology_resilience": {
+    "groundtruth_gt": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "inferred_txprobe_inf": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "drop_5pct_edges": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "drop_10pct_edges": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "drop_20pct_edges": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "add_5pct_false_edges": {
+      "top1_rate": 62.5,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.38,
+      "masked_top1_rate": 62.5
+    },
+    "add_10pct_false_edges": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    }
+  },
+  "dimension_3_timestamp_monitoring_coverage": {
+    "monitor_5pct": {
+      "top1_rate": 0.0,
+      "top3_rate": 0.0,
+      "avg_hop_error": 3.11,
+      "masked_top1_rate": 0.0
+    },
+    "monitor_10pct": {
+      "top1_rate": 0.0,
+      "top3_rate": 22.22,
+      "avg_hop_error": 3.22,
+      "masked_top1_rate": 0.0
+    },
+    "monitor_20pct": {
+      "top1_rate": 0.0,
+      "top3_rate": 0.0,
+      "avg_hop_error": 2.78,
+      "masked_top1_rate": 0.0
+    },
+    "monitor_30pct": {
+      "top1_rate": 0.0,
+      "top3_rate": 33.33,
+      "avg_hop_error": 2.33,
+      "masked_top1_rate": 0.0
+    },
+    "monitor_50pct": {
+      "top1_rate": 33.33,
+      "top3_rate": 83.33,
+      "avg_hop_error": 0.89,
+      "masked_top1_rate": 33.33
+    },
+    "monitor_75pct": {
+      "top1_rate": 61.11,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.39,
+      "masked_top1_rate": 61.11
+    },
+    "monitor_90pct": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "monitor_100pct": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    }
+  },
+  "dimension_4_clock_jitter_skew": {
+    "jitter_sigma_0ms": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "jitter_sigma_2ms": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "jitter_sigma_5ms": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "jitter_sigma_10ms": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    },
+    "jitter_sigma_20ms": {
+      "top1_rate": 100.0,
+      "top3_rate": 100.0,
+      "avg_hop_error": 0.0,
+      "masked_top1_rate": 100.0
+    }
+  }
+}

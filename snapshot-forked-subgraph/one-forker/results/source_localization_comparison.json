@@ -1,0 +1,5255 @@
+{
+  "metadata": {
+    "title": "Block Source Localization Performance: Soft Expected Delays vs Oracle Delays",
+    "fork_run_file": "/mnt/ssd/hdhphat-mindfullab/Bitcoin-TxProbe/snapshot-forked-subgraph/one-forker/results/fork_subgraph_live_run_realtime_5ms.json",
+    "true_forker_node": 2,
+    "blocks_evaluated": [
+      "B1",
+      "B3"
+    ],
+    "coverages_evaluated": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.8
+    ]
+  },
+  "model_soft_delays": [
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.05,
+      "num_observed": 50,
+      "num_unobserved": 950,
+      "t_snap_ms": 398.686,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 899.537,
+      "inference_time_ms": 38.796,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 36521.2504,
+          "observed_sse": 14421.7437,
+          "censored_penalty": 22099.5067,
+          "estimated_t0": 179.6296,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 37202.2127,
+          "observed_sse": 14468.883,
+          "censored_penalty": 22733.3297,
+          "estimated_t0": 185.3457,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 915,
+          "rank": 3,
+          "loss": 38146.511,
+          "observed_sse": 14667.6741,
+          "censored_penalty": 23478.8369,
+          "estimated_t0": 185.2617,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 386,
+          "rank": 4,
+          "loss": 38465.2573,
+          "observed_sse": 14947.6039,
+          "censored_penalty": 23517.6535,
+          "estimated_t0": 198.6159,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 5,
+          "loss": 38483.4098,
+          "observed_sse": 14945.8785,
+          "censored_penalty": 23537.5313,
+          "estimated_t0": 188.4447,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 309,
+          "rank": 6,
+          "loss": 38499.6278,
+          "observed_sse": 14735.2529,
+          "censored_penalty": 23764.3748,
+          "estimated_t0": 194.2117,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 184,
+          "rank": 7,
+          "loss": 38592.6283,
+          "observed_sse": 14883.5671,
+          "censored_penalty": 23709.0612,
+          "estimated_t0": 193.7723,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 712,
+          "rank": 8,
+          "loss": 38675.3134,
+          "observed_sse": 14905.6555,
+          "censored_penalty": 23769.6579,
+          "estimated_t0": 193.947,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 417,
+          "rank": 9,
+          "loss": 38694.6879,
+          "observed_sse": 14804.7962,
+          "censored_penalty": 23889.8918,
+          "estimated_t0": 200.3269,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 501,
+          "rank": 10,
+          "loss": 38700.2681,
+          "observed_sse": 14992.2871,
+          "censored_penalty": 23707.981,
+          "estimated_t0": 198.9659,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.05,
+      "num_observed": 49,
+      "num_unobserved": 951,
+      "t_snap_ms": 398.686,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 903.203,
+      "inference_time_ms": 22.218,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 35096.447,
+          "observed_sse": 14044.1204,
+          "censored_penalty": 21052.3267,
+          "estimated_t0": 183.2955,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 35190.3644,
+          "observed_sse": 13769.1223,
+          "censored_penalty": 21421.2421,
+          "estimated_t0": 189.8067,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 915,
+          "rank": 3,
+          "loss": 35925.7486,
+          "observed_sse": 13859.0364,
+          "censored_penalty": 22066.7122,
+          "estimated_t0": 189.9691,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 712,
+          "rank": 4,
+          "loss": 35991.0482,
+          "observed_sse": 13819.7254,
+          "censored_penalty": 22171.3228,
+          "estimated_t0": 199.2198,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 386,
+          "rank": 5,
+          "loss": 36083.4378,
+          "observed_sse": 14044.5095,
+          "censored_penalty": 22038.9283,
+          "estimated_t0": 203.5315,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 726,
+          "rank": 6,
+          "loss": 36161.9191,
+          "observed_sse": 13823.7856,
+          "censored_penalty": 22338.1335,
+          "estimated_t0": 200.4562,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 7,
+          "rank": 7,
+          "loss": 36171.7593,
+          "observed_sse": 14065.8145,
+          "censored_penalty": 22105.9448,
+          "estimated_t0": 183.7917,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 501,
+          "rank": 8,
+          "loss": 36185.6552,
+          "observed_sse": 14011.6497,
+          "censored_penalty": 22174.0055,
+          "estimated_t0": 204.0385,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 482,
+          "rank": 9,
+          "loss": 36207.4337,
+          "observed_sse": 13665.4056,
+          "censored_penalty": 22542.0282,
+          "estimated_t0": 196.4994,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 309,
+          "rank": 10,
+          "loss": 36217.7938,
+          "observed_sse": 13896.0551,
+          "censored_penalty": 22321.7387,
+          "estimated_t0": 198.9865,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.1,
+      "num_observed": 100,
+      "num_unobserved": 900,
+      "t_snap_ms": 415.243,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 979.322,
+      "inference_time_ms": 22.168,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 20960.7793,
+          "observed_sse": 13640.7677,
+          "censored_penalty": 7320.0116,
+          "estimated_t0": 259.4144,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 21343.7124,
+          "observed_sse": 13648.0933,
+          "censored_penalty": 7695.6192,
+          "estimated_t0": 265.2091,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 915,
+          "rank": 3,
+          "loss": 21869.0127,
+          "observed_sse": 14031.9552,
+          "censored_penalty": 7837.0575,
+          "estimated_t0": 266.7256,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 386,
+          "rank": 4,
+          "loss": 21998.0714,
+          "observed_sse": 14342.1982,
+          "censored_penalty": 7655.8732,
+          "estimated_t0": 281.1046,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 309,
+          "rank": 5,
+          "loss": 22027.9225,
+          "observed_sse": 14225.3899,
+          "censored_penalty": 7802.5326,
+          "estimated_t0": 276.7209,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 6,
+          "loss": 22067.1278,
+          "observed_sse": 14163.5223,
+          "censored_penalty": 7903.6055,
+          "estimated_t0": 269.7396,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 184,
+          "rank": 7,
+          "loss": 22101.2799,
+          "observed_sse": 14321.5923,
+          "censored_penalty": 7779.6875,
+          "estimated_t0": 276.2176,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 7,
+          "rank": 8,
+          "loss": 22120.793,
+          "observed_sse": 14370.5702,
+          "censored_penalty": 7750.2228,
+          "estimated_t0": 261.1188,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 726,
+          "rank": 9,
+          "loss": 22128.5434,
+          "observed_sse": 14384.1636,
+          "censored_penalty": 7744.3799,
+          "estimated_t0": 278.5505,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 501,
+          "rank": 10,
+          "loss": 22141.5031,
+          "observed_sse": 14341.0128,
+          "censored_penalty": 7800.4903,
+          "estimated_t0": 281.3129,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.1,
+      "num_observed": 99,
+      "num_unobserved": 901,
+      "t_snap_ms": 415.243,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 981.942,
+      "inference_time_ms": 21.548,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 19992.1383,
+          "observed_sse": 13091.9309,
+          "censored_penalty": 6900.2074,
+          "estimated_t0": 262.0348,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 20063.2827,
+          "observed_sse": 12877.1169,
+          "censored_penalty": 7186.1658,
+          "estimated_t0": 268.2237,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 915,
+          "rank": 3,
+          "loss": 20475.562,
+          "observed_sse": 13179.684,
+          "censored_penalty": 7295.878,
+          "estimated_t0": 269.8783,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 712,
+          "rank": 4,
+          "loss": 20511.1778,
+          "observed_sse": 13165.5425,
+          "censored_penalty": 7345.6353,
+          "estimated_t0": 279.1987,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 386,
+          "rank": 5,
+          "loss": 20519.9784,
+          "observed_sse": 13420.2732,
+          "censored_penalty": 7099.7052,
+          "estimated_t0": 284.3708,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 726,
+          "rank": 6,
+          "loss": 20562.3545,
+          "observed_sse": 13396.0269,
+          "censored_penalty": 7166.3276,
+          "estimated_t0": 281.9171,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 7,
+          "rank": 7,
+          "loss": 20564.9911,
+          "observed_sse": 13390.6324,
+          "censored_penalty": 7174.3587,
+          "estimated_t0": 264.4731,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 501,
+          "rank": 8,
+          "loss": 20593.299,
+          "observed_sse": 13368.6364,
+          "censored_penalty": 7224.6626,
+          "estimated_t0": 284.6554,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 309,
+          "rank": 9,
+          "loss": 20601.1719,
+          "observed_sse": 13347.1967,
+          "censored_penalty": 7253.9752,
+          "estimated_t0": 279.9176,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 482,
+          "rank": 10,
+          "loss": 20612.5527,
+          "observed_sse": 13295.0667,
+          "censored_penalty": 7317.486,
+          "estimated_t0": 277.7978,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.2,
+      "num_observed": 200,
+      "num_unobserved": 800,
+      "t_snap_ms": 427.474,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 1024.809,
+      "inference_time_ms": 21.546,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 11757.2028,
+          "observed_sse": 8969.0076,
+          "censored_penalty": 2788.1952,
+          "estimated_t0": 304.901,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 11998.1295,
+          "observed_sse": 9049.8441,
+          "censored_penalty": 2948.2854,
+          "estimated_t0": 311.4524,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 915,
+          "rank": 3,
+          "loss": 12257.6624,
+          "observed_sse": 9287.6511,
+          "censored_penalty": 2970.0113,
+          "estimated_t0": 313.5434,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 386,
+          "rank": 4,
+          "loss": 12329.3884,
+          "observed_sse": 9319.8787,
+          "censored_penalty": 3009.5097,
+          "estimated_t0": 326.6611,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 309,
+          "rank": 5,
+          "loss": 12349.0247,
+          "observed_sse": 9288.8239,
+          "censored_penalty": 3060.2008,
+          "estimated_t0": 322.6945,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 184,
+          "rank": 6,
+          "loss": 12360.0269,
+          "observed_sse": 9427.0895,
+          "censored_penalty": 2932.9374,
+          "estimated_t0": 322.9958,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 7,
+          "loss": 12376.3226,
+          "observed_sse": 9308.5982,
+          "censored_penalty": 3067.7244,
+          "estimated_t0": 316.1767,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 7,
+          "rank": 8,
+          "loss": 12390.3965,
+          "observed_sse": 9459.0069,
+          "censored_penalty": 2931.3896,
+          "estimated_t0": 307.7406,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 726,
+          "rank": 9,
+          "loss": 12391.3367,
+          "observed_sse": 9402.8386,
+          "censored_penalty": 2988.4981,
+          "estimated_t0": 324.7514,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 501,
+          "rank": 10,
+          "loss": 12397.3275,
+          "observed_sse": 9385.7893,
+          "censored_penalty": 3011.5382,
+          "estimated_t0": 327.6287,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.2,
+      "num_observed": 199,
+      "num_unobserved": 801,
+      "t_snap_ms": 427.474,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 1026.341,
+      "inference_time_ms": 23.793,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 11191.2866,
+          "observed_sse": 8544.5715,
+          "censored_penalty": 2646.7151,
+          "estimated_t0": 306.4332,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 11266.6756,
+          "observed_sse": 8495.2527,
+          "censored_penalty": 2771.4229,
+          "estimated_t0": 313.1845,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 915,
+          "rank": 3,
+          "loss": 11466.0311,
+          "observed_sse": 8683.6282,
+          "censored_penalty": 2782.4029,
+          "estimated_t0": 315.3471,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 386,
+          "rank": 4,
+          "loss": 11492.7547,
+          "observed_sse": 8679.3882,
+          "censored_penalty": 2813.3665,
+          "estimated_t0": 328.5149,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 712,
+          "rank": 5,
+          "loss": 11504.987,
+          "observed_sse": 8639.8136,
+          "censored_penalty": 2865.1733,
+          "estimated_t0": 324.2948,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 726,
+          "rank": 6,
+          "loss": 11509.2785,
+          "observed_sse": 8722.7361,
+          "censored_penalty": 2786.5424,
+          "estimated_t0": 326.6585,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 7,
+          "rank": 7,
+          "loss": 11514.2293,
+          "observed_sse": 8782.2773,
+          "censored_penalty": 2731.9519,
+          "estimated_t0": 309.6436,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 501,
+          "rank": 8,
+          "loss": 11524.4442,
+          "observed_sse": 8714.2956,
+          "censored_penalty": 2810.1486,
+          "estimated_t0": 329.5243,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 482,
+          "rank": 9,
+          "loss": 11532.7874,
+          "observed_sse": 8682.9124,
+          "censored_penalty": 2849.8749,
+          "estimated_t0": 322.88,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 309,
+          "rank": 10,
+          "loss": 11538.9195,
+          "observed_sse": 8672.0475,
+          "censored_penalty": 2866.872,
+          "estimated_t0": 324.5159,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.3,
+      "num_observed": 300,
+      "num_unobserved": 700,
+      "t_snap_ms": 444.524,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 1045.242,
+      "inference_time_ms": 29.179,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 9277.6966,
+          "observed_sse": 6865.4,
+          "censored_penalty": 2412.2966,
+          "estimated_t0": 325.3345,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 9515.6344,
+          "observed_sse": 6903.4449,
+          "censored_penalty": 2612.1895,
+          "estimated_t0": 331.678,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 915,
+          "rank": 3,
+          "loss": 9680.9209,
+          "observed_sse": 7088.4854,
+          "censored_penalty": 2592.4355,
+          "estimated_t0": 334.0557,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 184,
+          "rank": 4,
+          "loss": 9723.1786,
+          "observed_sse": 7173.19,
+          "censored_penalty": 2549.9886,
+          "estimated_t0": 343.568,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 386,
+          "rank": 5,
+          "loss": 9724.7679,
+          "observed_sse": 7111.7009,
+          "censored_penalty": 2613.067,
+          "estimated_t0": 347.3619,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 726,
+          "rank": 6,
+          "loss": 9748.2677,
+          "observed_sse": 7197.2177,
+          "censored_penalty": 2551.05,
+          "estimated_t0": 345.7105,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 309,
+          "rank": 7,
+          "loss": 9752.8244,
+          "observed_sse": 7123.613,
+          "censored_penalty": 2629.2114,
+          "estimated_t0": 343.6292,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 8,
+          "loss": 9768.6137,
+          "observed_sse": 7142.3102,
+          "censored_penalty": 2626.3035,
+          "estimated_t0": 337.1674,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 418,
+          "rank": 9,
+          "loss": 9776.7568,
+          "observed_sse": 7195.2775,
+          "censored_penalty": 2581.4793,
+          "estimated_t0": 344.0375,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 7,
+          "rank": 10,
+          "loss": 9783.3857,
+          "observed_sse": 7136.4903,
+          "censored_penalty": 2646.8954,
+          "estimated_t0": 327.6433,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.3,
+      "num_observed": 299,
+      "num_unobserved": 701,
+      "t_snap_ms": 444.524,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 1046.33,
+      "inference_time_ms": 28.24,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 8858.6017,
+          "observed_sse": 6533.1888,
+          "censored_penalty": 2325.4129,
+          "estimated_t0": 326.4226,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 8976.3559,
+          "observed_sse": 6479.6625,
+          "censored_penalty": 2496.6934,
+          "estimated_t0": 332.8985,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 915,
+          "rank": 3,
+          "loss": 9098.7588,
+          "observed_sse": 6629.02,
+          "censored_penalty": 2469.7388,
+          "estimated_t0": 335.3248,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 726,
+          "rank": 4,
+          "loss": 9102.6308,
+          "observed_sse": 6683.1514,
+          "censored_penalty": 2419.4793,
+          "estimated_t0": 347.0498,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 386,
+          "rank": 5,
+          "loss": 9110.7249,
+          "observed_sse": 6626.1105,
+          "censored_penalty": 2484.6144,
+          "estimated_t0": 348.6649,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 184,
+          "rank": 6,
+          "loss": 9136.1237,
+          "observed_sse": 6708.814,
+          "censored_penalty": 2427.3097,
+          "estimated_t0": 344.8439,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 7,
+          "rank": 7,
+          "loss": 9140.7796,
+          "observed_sse": 6627.2177,
+          "censored_penalty": 2513.5619,
+          "estimated_t0": 328.9764,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 501,
+          "rank": 8,
+          "loss": 9151.0089,
+          "observed_sse": 6610.6049,
+          "censored_penalty": 2540.4039,
+          "estimated_t0": 349.2545,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 712,
+          "rank": 9,
+          "loss": 9157.1363,
+          "observed_sse": 6576.2897,
+          "censored_penalty": 2580.8467,
+          "estimated_t0": 344.1771,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 309,
+          "rank": 10,
+          "loss": 9157.6674,
+          "observed_sse": 6654.219,
+          "censored_penalty": 2503.4483,
+          "estimated_t0": 344.9114,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.5,
+      "num_observed": 500,
+      "num_unobserved": 500,
+      "t_snap_ms": 457.993,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 1067.126,
+      "inference_time_ms": 29.984,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 6565.8779,
+          "observed_sse": 4872.5809,
+          "censored_penalty": 1693.2971,
+          "estimated_t0": 347.2188,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 6773.3928,
+          "observed_sse": 4933.9601,
+          "censored_penalty": 1839.4327,
+          "estimated_t0": 354.0408,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 184,
+          "rank": 3,
+          "loss": 6842.1937,
+          "observed_sse": 5112.1625,
+          "censored_penalty": 1730.0313,
+          "estimated_t0": 366.185,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 386,
+          "rank": 4,
+          "loss": 6851.2128,
+          "observed_sse": 5094.9696,
+          "censored_penalty": 1756.2431,
+          "estimated_t0": 370.262,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 915,
+          "rank": 5,
+          "loss": 6865.2902,
+          "observed_sse": 5049.5892,
+          "censored_penalty": 1815.701,
+          "estimated_t0": 356.4191,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 501,
+          "rank": 6,
+          "loss": 6885.2859,
+          "observed_sse": 5133.1769,
+          "censored_penalty": 1752.109,
+          "estimated_t0": 371.2226,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 418,
+          "rank": 7,
+          "loss": 6885.914,
+          "observed_sse": 5132.786,
+          "censored_penalty": 1753.1279,
+          "estimated_t0": 366.7334,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 213,
+          "rank": 8,
+          "loss": 6888.1772,
+          "observed_sse": 5111.4586,
+          "censored_penalty": 1776.7186,
+          "estimated_t0": 360.0036,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 417,
+          "rank": 9,
+          "loss": 6893.0205,
+          "observed_sse": 5137.5767,
+          "censored_penalty": 1755.4438,
+          "estimated_t0": 373.1081,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 726,
+          "rank": 10,
+          "loss": 6894.1262,
+          "observed_sse": 5109.8554,
+          "censored_penalty": 1784.2708,
+          "estimated_t0": 367.9644,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.5,
+      "num_observed": 499,
+      "num_unobserved": 501,
+      "t_snap_ms": 457.993,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 1067.822,
+      "inference_time_ms": 30.024,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 6299.5597,
+          "observed_sse": 4640.2563,
+          "censored_penalty": 1659.3034,
+          "estimated_t0": 347.9147,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 6424.3699,
+          "observed_sse": 4642.6632,
+          "censored_penalty": 1781.7067,
+          "estimated_t0": 354.8169,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 386,
+          "rank": 3,
+          "loss": 6453.8186,
+          "observed_sse": 4763.4862,
+          "censored_penalty": 1690.3324,
+          "estimated_t0": 371.0887,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 184,
+          "rank": 4,
+          "loss": 6462.2444,
+          "observed_sse": 4794.4916,
+          "censored_penalty": 1667.7528,
+          "estimated_t0": 366.9948,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 18,
+          "rank": 5,
+          "loss": 6470.6869,
+          "observed_sse": 4815.521,
+          "censored_penalty": 1655.1659,
+          "estimated_t0": 358.5007,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 501,
+          "rank": 6,
+          "loss": 6471.493,
+          "observed_sse": 4787.8674,
+          "censored_penalty": 1683.6256,
+          "estimated_t0": 372.066,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 726,
+          "rank": 7,
+          "loss": 6475.7717,
+          "observed_sse": 4761.2909,
+          "censored_penalty": 1714.4808,
+          "estimated_t0": 368.8116,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 417,
+          "rank": 8,
+          "loss": 6485.5681,
+          "observed_sse": 4797.7329,
+          "censored_penalty": 1687.8351,
+          "estimated_t0": 373.945,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 733,
+          "rank": 9,
+          "loss": 6486.7827,
+          "observed_sse": 4820.7343,
+          "censored_penalty": 1666.0484,
+          "estimated_t0": 367.419,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 915,
+          "rank": 10,
+          "loss": 6487.9207,
+          "observed_sse": 4735.4948,
+          "censored_penalty": 1752.4259,
+          "estimated_t0": 357.2244,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.8,
+      "num_observed": 800,
+      "num_unobserved": 200,
+      "t_snap_ms": 466.507,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 1083.131,
+      "inference_time_ms": 24.05,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 4754.5177,
+          "observed_sse": 3517.4069,
+          "censored_penalty": 1237.1108,
+          "estimated_t0": 363.223,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 4850.1759,
+          "observed_sse": 3603.9203,
+          "censored_penalty": 1246.2556,
+          "estimated_t0": 370.9165,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 915,
+          "rank": 3,
+          "loss": 4880.6677,
+          "observed_sse": 3675.7415,
+          "censored_penalty": 1204.9263,
+          "estimated_t0": 373.2338,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 386,
+          "rank": 4,
+          "loss": 4885.4734,
+          "observed_sse": 3682.3437,
+          "censored_penalty": 1203.1296,
+          "estimated_t0": 386.7499,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 433,
+          "rank": 5,
+          "loss": 4892.0556,
+          "observed_sse": 3730.9374,
+          "censored_penalty": 1161.1182,
+          "estimated_t0": 382.8239,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 954,
+          "rank": 6,
+          "loss": 4900.1583,
+          "observed_sse": 3784.1263,
+          "censored_penalty": 1116.0319,
+          "estimated_t0": 381.3597,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 7,
+          "rank": 7,
+          "loss": 4902.2909,
+          "observed_sse": 3714.5635,
+          "censored_penalty": 1187.7273,
+          "estimated_t0": 367.2231,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 18,
+          "rank": 8,
+          "loss": 4907.7051,
+          "observed_sse": 3730.8658,
+          "censored_penalty": 1176.8393,
+          "estimated_t0": 374.0195,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 48,
+          "rank": 9,
+          "loss": 4908.4252,
+          "observed_sse": 3752.4282,
+          "censored_penalty": 1155.997,
+          "estimated_t0": 377.3531,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 40,
+          "rank": 10,
+          "loss": 4915.5132,
+          "observed_sse": 3726.2406,
+          "censored_penalty": 1189.2727,
+          "estimated_t0": 380.1127,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.8,
+      "num_observed": 799,
+      "num_unobserved": 201,
+      "t_snap_ms": 466.507,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 1083.585,
+      "inference_time_ms": 22.049,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 4609.872,
+          "observed_sse": 3356.4824,
+          "censored_penalty": 1253.3896,
+          "estimated_t0": 363.6776,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 954,
+          "rank": 2,
+          "loss": 4611.2197,
+          "observed_sse": 3535.1511,
+          "censored_penalty": 1076.0686,
+          "estimated_t0": 381.9228,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 172,
+          "rank": 3,
+          "loss": 4619.3969,
+          "observed_sse": 3514.1601,
+          "censored_penalty": 1105.2368,
+          "estimated_t0": 364.3641,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 18,
+          "rank": 4,
+          "loss": 4620.0841,
+          "observed_sse": 3483.8746,
+          "censored_penalty": 1136.2094,
+          "estimated_t0": 374.5804,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 723,
+          "rank": 5,
+          "loss": 4620.8455,
+          "observed_sse": 3525.4807,
+          "censored_penalty": 1095.3648,
+          "estimated_t0": 383.1804,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 386,
+          "rank": 6,
+          "loss": 4625.0041,
+          "observed_sse": 3456.3276,
+          "censored_penalty": 1168.6765,
+          "estimated_t0": 387.2868,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 127,
+          "rank": 7,
+          "loss": 4625.9813,
+          "observed_sse": 3523.1401,
+          "censored_penalty": 1102.8412,
+          "estimated_t0": 381.2357,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 433,
+          "rank": 8,
+          "loss": 4627.223,
+          "observed_sse": 3501.0239,
+          "censored_penalty": 1126.1992,
+          "estimated_t0": 383.3654,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 48,
+          "rank": 9,
+          "loss": 4628.3579,
+          "observed_sse": 3511.3602,
+          "censored_penalty": 1116.9976,
+          "estimated_t0": 377.9073,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 7,
+          "rank": 10,
+          "loss": 4628.3881,
+          "observed_sse": 3478.6155,
+          "censored_penalty": 1149.7726,
+          "estimated_t0": 367.7715,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.05,
+      "num_observed": 50,
+      "num_unobserved": 950,
+      "t_snap_ms": 551.715,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 442.777,
+      "inference_time_ms": 24.747,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 51592.0495,
+          "observed_sse": 14662.7839,
+          "censored_penalty": 36929.2656,
+          "estimated_t0": 288.8627,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 54263.8492,
+          "observed_sse": 14939.0656,
+          "censored_penalty": 39324.7836,
+          "estimated_t0": 290.7557,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 493,
+          "rank": 3,
+          "loss": 54933.3213,
+          "observed_sse": 15067.4597,
+          "censored_penalty": 39865.8616,
+          "estimated_t0": 286.9481,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 915,
+          "rank": 4,
+          "loss": 55041.6593,
+          "observed_sse": 15014.8378,
+          "censored_penalty": 40026.8215,
+          "estimated_t0": 291.33,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 31,
+          "rank": 5,
+          "loss": 55278.1865,
+          "observed_sse": 15417.0499,
+          "censored_penalty": 39861.1366,
+          "estimated_t0": 285.8252,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 905,
+          "rank": 6,
+          "loss": 55279.1522,
+          "observed_sse": 14879.7692,
+          "censored_penalty": 40399.383,
+          "estimated_t0": 294.5389,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 213,
+          "rank": 7,
+          "loss": 55552.0876,
+          "observed_sse": 15133.3349,
+          "censored_penalty": 40418.7527,
+          "estimated_t0": 293.7682,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 832,
+          "rank": 8,
+          "loss": 55891.919,
+          "observed_sse": 15566.3177,
+          "censored_penalty": 40325.6012,
+          "estimated_t0": 299.7634,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 141,
+          "rank": 9,
+          "loss": 56133.3195,
+          "observed_sse": 15710.7588,
+          "censored_penalty": 40422.5607,
+          "estimated_t0": 287.6351,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 951,
+          "rank": 10,
+          "loss": 56159.5277,
+          "observed_sse": 15572.6839,
+          "censored_penalty": 40586.8438,
+          "estimated_t0": 283.8346,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.05,
+      "num_observed": 49,
+      "num_unobserved": 951,
+      "t_snap_ms": 551.715,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 436.882,
+      "inference_time_ms": 23.76,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 47958.6872,
+          "observed_sse": 13224.381,
+          "censored_penalty": 34734.3062,
+          "estimated_t0": 294.7578,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 49820.1578,
+          "observed_sse": 13057.8424,
+          "censored_penalty": 36762.3153,
+          "estimated_t0": 297.3679,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 493,
+          "rank": 3,
+          "loss": 50070.5948,
+          "observed_sse": 12936.5974,
+          "censored_penalty": 37133.9974,
+          "estimated_t0": 293.9315,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 915,
+          "rank": 4,
+          "loss": 50294.2747,
+          "observed_sse": 12960.0078,
+          "censored_penalty": 37334.2669,
+          "estimated_t0": 298.202,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 31,
+          "rank": 5,
+          "loss": 50478.4483,
+          "observed_sse": 13328.5221,
+          "censored_penalty": 37149.9262,
+          "estimated_t0": 292.758,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 905,
+          "rank": 6,
+          "loss": 50536.135,
+          "observed_sse": 12834.8062,
+          "censored_penalty": 37701.3288,
+          "estimated_t0": 301.3925,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 832,
+          "rank": 7,
+          "loss": 50738.3593,
+          "observed_sse": 13264.7801,
+          "censored_penalty": 37473.5792,
+          "estimated_t0": 307.0011,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 949,
+          "rank": 8,
+          "loss": 50976.835,
+          "observed_sse": 13078.7109,
+          "censored_penalty": 37898.1241,
+          "estimated_t0": 308.0764,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 951,
+          "rank": 9,
+          "loss": 51016.4569,
+          "observed_sse": 13284.1972,
+          "censored_penalty": 37732.2597,
+          "estimated_t0": 291.0544,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 9,
+          "rank": 10,
+          "loss": 51025.5699,
+          "observed_sse": 12881.6659,
+          "censored_penalty": 38143.904,
+          "estimated_t0": 300.5141,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.1,
+      "num_observed": 100,
+      "num_unobserved": 900,
+      "t_snap_ms": 619.18,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 325.696,
+      "inference_time_ms": 25.27,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 41663.6771,
+          "observed_sse": 21365.3043,
+          "censored_penalty": 20298.3727,
+          "estimated_t0": 405.9441,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 43436.9826,
+          "observed_sse": 21983.7214,
+          "censored_penalty": 21453.2613,
+          "estimated_t0": 410.0786,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 915,
+          "rank": 3,
+          "loss": 43940.995,
+          "observed_sse": 22258.977,
+          "censored_penalty": 21682.018,
+          "estimated_t0": 411.6242,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 493,
+          "rank": 4,
+          "loss": 43965.9575,
+          "observed_sse": 22002.9065,
+          "censored_penalty": 21963.051,
+          "estimated_t0": 406.0099,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 31,
+          "rank": 5,
+          "loss": 44143.7804,
+          "observed_sse": 22172.1069,
+          "censored_penalty": 21971.6735,
+          "estimated_t0": 404.8491,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 905,
+          "rank": 6,
+          "loss": 44159.4902,
+          "observed_sse": 22389.8015,
+          "censored_penalty": 21769.6888,
+          "estimated_t0": 415.4501,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 213,
+          "rank": 7,
+          "loss": 44174.3464,
+          "observed_sse": 22675.6257,
+          "censored_penalty": 21498.7207,
+          "estimated_t0": 415.5576,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 832,
+          "rank": 8,
+          "loss": 44417.4398,
+          "observed_sse": 22551.1867,
+          "censored_penalty": 21866.2531,
+          "estimated_t0": 420.2065,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 141,
+          "rank": 9,
+          "loss": 44539.3232,
+          "observed_sse": 22774.2389,
+          "censored_penalty": 21765.0843,
+          "estimated_t0": 408.6184,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 951,
+          "rank": 10,
+          "loss": 44581.4926,
+          "observed_sse": 22754.9545,
+          "censored_penalty": 21826.5381,
+          "estimated_t0": 405.0113,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.1,
+      "num_observed": 99,
+      "num_unobserved": 901,
+      "t_snap_ms": 619.18,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 321.595,
+      "inference_time_ms": 23.534,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 39076.6688,
+          "observed_sse": 19899.75,
+          "censored_penalty": 19176.9188,
+          "estimated_t0": 410.0446,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 40375.5189,
+          "observed_sse": 20200.5137,
+          "censored_penalty": 20175.0051,
+          "estimated_t0": 414.5566,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 493,
+          "rank": 3,
+          "loss": 40665.0763,
+          "observed_sse": 20054.4824,
+          "censored_penalty": 20610.5939,
+          "estimated_t0": 410.6689,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 915,
+          "rank": 4,
+          "loss": 40704.8029,
+          "observed_sse": 20352.6887,
+          "censored_penalty": 20352.1142,
+          "estimated_t0": 416.2407,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 31,
+          "rank": 5,
+          "loss": 40876.0573,
+          "observed_sse": 20249.0143,
+          "censored_penalty": 20627.0429,
+          "estimated_t0": 409.4828,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 905,
+          "rank": 6,
+          "loss": 40925.4548,
+          "observed_sse": 20487.4852,
+          "censored_penalty": 20437.9696,
+          "estimated_t0": 420.0637,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 832,
+          "rank": 7,
+          "loss": 40948.4376,
+          "observed_sse": 20476.0375,
+          "censored_penalty": 20472.4,
+          "estimated_t0": 425.0054,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 951,
+          "rank": 8,
+          "loss": 41117.5412,
+          "observed_sse": 20683.2429,
+          "censored_penalty": 20434.2983,
+          "estimated_t0": 409.8087,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 213,
+          "rank": 9,
+          "loss": 41124.2939,
+          "observed_sse": 20903.697,
+          "censored_penalty": 20220.597,
+          "estimated_t0": 420.0308,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 9,
+          "rank": 10,
+          "loss": 41260.4916,
+          "observed_sse": 20520.375,
+          "censored_penalty": 20740.1167,
+          "estimated_t0": 419.3263,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.2,
+      "num_observed": 200,
+      "num_unobserved": 800,
+      "t_snap_ms": 656.757,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 240.319,
+      "inference_time_ms": 26.043,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 27048.1002,
+          "observed_sse": 18076.6757,
+          "censored_penalty": 8971.4245,
+          "estimated_t0": 491.3211,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 28124.0529,
+          "observed_sse": 18614.6641,
+          "censored_penalty": 9509.3888,
+          "estimated_t0": 496.8217,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 915,
+          "rank": 3,
+          "loss": 28448.1802,
+          "observed_sse": 18729.5552,
+          "censored_penalty": 9718.625,
+          "estimated_t0": 498.2149,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 493,
+          "rank": 4,
+          "loss": 28467.1148,
+          "observed_sse": 18809.8564,
+          "censored_penalty": 9657.2584,
+          "estimated_t0": 493.713,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 5,
+          "loss": 28495.5431,
+          "observed_sse": 19089.4772,
+          "censored_penalty": 9406.0659,
+          "estimated_t0": 502.8575,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 905,
+          "rank": 6,
+          "loss": 28541.754,
+          "observed_sse": 18923.3383,
+          "censored_penalty": 9618.4157,
+          "estimated_t0": 502.7205,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 31,
+          "rank": 7,
+          "loss": 28566.2671,
+          "observed_sse": 18893.7307,
+          "censored_penalty": 9672.5364,
+          "estimated_t0": 492.4959,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 141,
+          "rank": 8,
+          "loss": 28670.1569,
+          "observed_sse": 19237.1558,
+          "censored_penalty": 9433.0011,
+          "estimated_t0": 496.6133,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 832,
+          "rank": 9,
+          "loss": 28679.9181,
+          "observed_sse": 18998.8738,
+          "censored_penalty": 9681.0443,
+          "estimated_t0": 507.5221,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 951,
+          "rank": 10,
+          "loss": 28778.6062,
+          "observed_sse": 19053.3725,
+          "censored_penalty": 9725.2337,
+          "estimated_t0": 492.0168,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.2,
+      "num_observed": 199,
+      "num_unobserved": 801,
+      "t_snap_ms": 656.757,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 237.85,
+      "inference_time_ms": 22.121,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 25483.2809,
+          "observed_sse": 16948.3699,
+          "censored_penalty": 8534.9109,
+          "estimated_t0": 493.7901,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 26297.0734,
+          "observed_sse": 17289.1954,
+          "censored_penalty": 9007.878,
+          "estimated_t0": 499.4854,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 493,
+          "rank": 3,
+          "loss": 26510.7495,
+          "observed_sse": 17382.4712,
+          "censored_penalty": 9128.2784,
+          "estimated_t0": 496.4715,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 915,
+          "rank": 4,
+          "loss": 26525.4098,
+          "observed_sse": 17331.1971,
+          "censored_penalty": 9194.2126,
+          "estimated_t0": 500.9466,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 905,
+          "rank": 5,
+          "loss": 26620.3063,
+          "observed_sse": 17523.7821,
+          "censored_penalty": 9096.5242,
+          "estimated_t0": 505.4542,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 31,
+          "rank": 6,
+          "loss": 26627.0853,
+          "observed_sse": 17481.0003,
+          "censored_penalty": 9146.085,
+          "estimated_t0": 495.2415,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 832,
+          "rank": 7,
+          "loss": 26632.0655,
+          "observed_sse": 17496.9076,
+          "censored_penalty": 9135.1579,
+          "estimated_t0": 510.3482,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 8,
+          "loss": 26673.3297,
+          "observed_sse": 17765.9539,
+          "censored_penalty": 8907.3758,
+          "estimated_t0": 505.5216,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 951,
+          "rank": 9,
+          "loss": 26732.6285,
+          "observed_sse": 17554.2487,
+          "censored_penalty": 9178.3798,
+          "estimated_t0": 494.8407,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 141,
+          "rank": 10,
+          "loss": 26766.5303,
+          "observed_sse": 17848.0836,
+          "censored_penalty": 8918.4467,
+          "estimated_t0": 499.3389,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.3,
+      "num_observed": 300,
+      "num_unobserved": 700,
+      "t_snap_ms": 670.102,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 206.615,
+      "inference_time_ms": 27.804,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 19904.878,
+          "observed_sse": 14373.757,
+          "censored_penalty": 5531.121,
+          "estimated_t0": 525.0245,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 20668.1303,
+          "observed_sse": 14859.1035,
+          "censored_penalty": 5809.0268,
+          "estimated_t0": 531.4867,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 213,
+          "rank": 3,
+          "loss": 20911.8605,
+          "observed_sse": 15122.7618,
+          "censored_penalty": 5789.0987,
+          "estimated_t0": 537.1993,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 915,
+          "rank": 4,
+          "loss": 20916.0276,
+          "observed_sse": 14954.008,
+          "censored_penalty": 5962.0197,
+          "estimated_t0": 533.0439,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 493,
+          "rank": 5,
+          "loss": 20917.7018,
+          "observed_sse": 15008.6511,
+          "censored_penalty": 5909.0508,
+          "estimated_t0": 528.542,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 905,
+          "rank": 6,
+          "loss": 20939.7212,
+          "observed_sse": 15124.0573,
+          "censored_penalty": 5815.6639,
+          "estimated_t0": 537.8078,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 31,
+          "rank": 7,
+          "loss": 20985.2761,
+          "observed_sse": 15067.0843,
+          "censored_penalty": 5918.1918,
+          "estimated_t0": 527.336,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 832,
+          "rank": 8,
+          "loss": 21019.4776,
+          "observed_sse": 15219.8646,
+          "censored_penalty": 5799.613,
+          "estimated_t0": 542.9447,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 141,
+          "rank": 9,
+          "loss": 21042.0133,
+          "observed_sse": 15225.9365,
+          "censored_penalty": 5816.0768,
+          "estimated_t0": 530.9395,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 951,
+          "rank": 10,
+          "loss": 21123.5873,
+          "observed_sse": 15199.3851,
+          "censored_penalty": 5924.2022,
+          "estimated_t0": 527.0413,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.3,
+      "num_observed": 299,
+      "num_unobserved": 701,
+      "t_snap_ms": 670.102,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 204.859,
+      "inference_time_ms": 22.829,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 18793.8853,
+          "observed_sse": 13496.8376,
+          "censored_penalty": 5297.0478,
+          "estimated_t0": 526.7805,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 19373.3034,
+          "observed_sse": 13838.6027,
+          "censored_penalty": 5534.7007,
+          "estimated_t0": 533.3754,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 493,
+          "rank": 3,
+          "loss": 19533.0281,
+          "observed_sse": 13915.2458,
+          "censored_penalty": 5617.7822,
+          "estimated_t0": 530.4945,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 915,
+          "rank": 4,
+          "loss": 19554.3466,
+          "observed_sse": 13881.2218,
+          "censored_penalty": 5673.1248,
+          "estimated_t0": 534.9785,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 832,
+          "rank": 5,
+          "loss": 19572.6755,
+          "observed_sse": 14071.4542,
+          "censored_penalty": 5501.2213,
+          "estimated_t0": 544.9441,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 905,
+          "rank": 6,
+          "loss": 19579.5471,
+          "observed_sse": 14049.3006,
+          "censored_penalty": 5530.2465,
+          "estimated_t0": 539.7446,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 31,
+          "rank": 7,
+          "loss": 19612.2809,
+          "observed_sse": 13983.8899,
+          "censored_penalty": 5628.391,
+          "estimated_t0": 529.2799,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 8,
+          "loss": 19619.5693,
+          "observed_sse": 14104.0554,
+          "censored_penalty": 5515.5139,
+          "estimated_t0": 539.0873,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 951,
+          "rank": 9,
+          "loss": 19677.1004,
+          "observed_sse": 14054.3163,
+          "censored_penalty": 5622.7841,
+          "estimated_t0": 529.0378,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 141,
+          "rank": 10,
+          "loss": 19693.1596,
+          "observed_sse": 14160.7687,
+          "censored_penalty": 5532.391,
+          "estimated_t0": 532.8684,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.5,
+      "num_observed": 500,
+      "num_unobserved": 500,
+      "t_snap_ms": 691.959,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 172.725,
+      "inference_time_ms": 29.758,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 14273.6586,
+          "observed_sse": 10407.6641,
+          "censored_penalty": 3865.9945,
+          "estimated_t0": 558.915,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 14799.3215,
+          "observed_sse": 10757.4464,
+          "censored_penalty": 4041.8751,
+          "estimated_t0": 565.9625,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 213,
+          "rank": 3,
+          "loss": 14921.4976,
+          "observed_sse": 10932.7229,
+          "censored_penalty": 3988.7747,
+          "estimated_t0": 571.8088,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 832,
+          "rank": 4,
+          "loss": 14968.0733,
+          "observed_sse": 11002.019,
+          "censored_penalty": 3966.0543,
+          "estimated_t0": 577.6694,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 915,
+          "rank": 5,
+          "loss": 14973.6553,
+          "observed_sse": 10858.985,
+          "censored_penalty": 4114.6703,
+          "estimated_t0": 567.9461,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 905,
+          "rank": 6,
+          "loss": 14978.1631,
+          "observed_sse": 10911.9772,
+          "censored_penalty": 4066.1859,
+          "estimated_t0": 572.2327,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 493,
+          "rank": 7,
+          "loss": 14987.4296,
+          "observed_sse": 10869.4631,
+          "censored_penalty": 4117.9664,
+          "estimated_t0": 563.1825,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 31,
+          "rank": 8,
+          "loss": 15003.494,
+          "observed_sse": 10919.3011,
+          "censored_penalty": 4084.1929,
+          "estimated_t0": 562.1658,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 141,
+          "rank": 9,
+          "loss": 15043.0404,
+          "observed_sse": 10962.6453,
+          "censored_penalty": 4080.3951,
+          "estimated_t0": 565.3376,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 366,
+          "rank": 10,
+          "loss": 15123.1335,
+          "observed_sse": 11002.0815,
+          "censored_penalty": 4121.052,
+          "estimated_t0": 567.3782,
+          "hop_distance_to_true_source": 1
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.5,
+      "num_observed": 499,
+      "num_unobserved": 501,
+      "t_snap_ms": 691.959,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 171.605,
+      "inference_time_ms": 30.371,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 13558.1872,
+          "observed_sse": 9801.2426,
+          "censored_penalty": 3756.9446,
+          "estimated_t0": 560.0351,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 13959.5701,
+          "observed_sse": 10058.0235,
+          "censored_penalty": 3901.5466,
+          "estimated_t0": 567.1633,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 832,
+          "rank": 3,
+          "loss": 14029.9267,
+          "observed_sse": 10220.6085,
+          "censored_penalty": 3809.3181,
+          "estimated_t0": 578.9371,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 4,
+          "loss": 14083.633,
+          "observed_sse": 10233.9091,
+          "censored_penalty": 3849.7239,
+          "estimated_t0": 573.0094,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 493,
+          "rank": 5,
+          "loss": 14088.5135,
+          "observed_sse": 10123.2936,
+          "censored_penalty": 3965.2199,
+          "estimated_t0": 564.4218,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 915,
+          "rank": 6,
+          "loss": 14089.9779,
+          "observed_sse": 10125.3394,
+          "censored_penalty": 3964.6385,
+          "estimated_t0": 569.1753,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 905,
+          "rank": 7,
+          "loss": 14095.1543,
+          "observed_sse": 10178.0033,
+          "censored_penalty": 3917.1509,
+          "estimated_t0": 573.4622,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 31,
+          "rank": 8,
+          "loss": 14112.4754,
+          "observed_sse": 10179.1127,
+          "censored_penalty": 3933.3627,
+          "estimated_t0": 563.4003,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 141,
+          "rank": 9,
+          "loss": 14167.204,
+          "observed_sse": 10234.7026,
+          "censored_penalty": 3932.5014,
+          "estimated_t0": 566.5623,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 568,
+          "rank": 10,
+          "loss": 14184.9136,
+          "observed_sse": 10321.7128,
+          "censored_penalty": 3863.2009,
+          "estimated_t0": 583.3291,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.8,
+      "num_observed": 800,
+      "num_unobserved": 200,
+      "t_snap_ms": 702.857,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 147.477,
+      "inference_time_ms": 22.507,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 9902.3115,
+          "observed_sse": 7612.3735,
+          "censored_penalty": 2289.938,
+          "estimated_t0": 584.1633,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 10250.1428,
+          "observed_sse": 7876.8801,
+          "censored_penalty": 2373.2627,
+          "estimated_t0": 591.7222,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 141,
+          "rank": 3,
+          "loss": 10276.6865,
+          "observed_sse": 8048.4461,
+          "censored_penalty": 2228.2404,
+          "estimated_t0": 591.5236,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 4,
+          "loss": 10285.7761,
+          "observed_sse": 7978.8924,
+          "censored_penalty": 2306.8837,
+          "estimated_t0": 597.5209,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 832,
+          "rank": 5,
+          "loss": 10331.6221,
+          "observed_sse": 8015.6486,
+          "censored_penalty": 2315.9736,
+          "estimated_t0": 603.2439,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 31,
+          "rank": 6,
+          "loss": 10344.9506,
+          "observed_sse": 8001.9806,
+          "censored_penalty": 2342.97,
+          "estimated_t0": 588.154,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 915,
+          "rank": 7,
+          "loss": 10366.4425,
+          "observed_sse": 7960.1533,
+          "censored_penalty": 2406.2891,
+          "estimated_t0": 593.9196,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 905,
+          "rank": 8,
+          "loss": 10383.5617,
+          "observed_sse": 7980.0366,
+          "censored_penalty": 2403.525,
+          "estimated_t0": 598.0037,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 493,
+          "rank": 9,
+          "loss": 10403.4953,
+          "observed_sse": 7964.6793,
+          "censored_penalty": 2438.816,
+          "estimated_t0": 589.1038,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 366,
+          "rank": 10,
+          "loss": 10418.3158,
+          "observed_sse": 8063.8684,
+          "censored_penalty": 2354.4475,
+          "estimated_t0": 593.4649,
+          "hop_distance_to_true_source": 1
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.8,
+      "num_observed": 799,
+      "num_unobserved": 201,
+      "t_snap_ms": 702.857,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 146.745,
+      "inference_time_ms": 21.599,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 9474.1635,
+          "observed_sse": 7194.2741,
+          "censored_penalty": 2279.8894,
+          "estimated_t0": 584.8944,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 484,
+          "rank": 2,
+          "loss": 9714.4137,
+          "observed_sse": 7397.2852,
+          "censored_penalty": 2317.1285,
+          "estimated_t0": 592.5044,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 141,
+          "rank": 3,
+          "loss": 9714.8278,
+          "observed_sse": 7549.562,
+          "censored_penalty": 2165.2658,
+          "estimated_t0": 592.3213,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 832,
+          "rank": 4,
+          "loss": 9720.3786,
+          "observed_sse": 7482.909,
+          "censored_penalty": 2237.4696,
+          "estimated_t0": 604.0676,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 5,
+          "loss": 9752.3566,
+          "observed_sse": 7499.6676,
+          "censored_penalty": 2252.689,
+          "estimated_t0": 598.3029,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 31,
+          "rank": 6,
+          "loss": 9769.6023,
+          "observed_sse": 7495.4449,
+          "censored_penalty": 2274.1574,
+          "estimated_t0": 588.9576,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 915,
+          "rank": 7,
+          "loss": 9795.9029,
+          "observed_sse": 7457.9234,
+          "censored_penalty": 2337.9795,
+          "estimated_t0": 594.7198,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 905,
+          "rank": 8,
+          "loss": 9813.1482,
+          "observed_sse": 7477.8733,
+          "censored_penalty": 2335.2749,
+          "estimated_t0": 598.8039,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 493,
+          "rank": 9,
+          "loss": 9820.8303,
+          "observed_sse": 7454.3802,
+          "censored_penalty": 2366.4501,
+          "estimated_t0": 589.9102,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 280,
+          "rank": 10,
+          "loss": 9848.6644,
+          "observed_sse": 7571.6966,
+          "censored_penalty": 2276.9678,
+          "estimated_t0": 606.3876,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    }
+  ],
+  "model_oracle_delays": [
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.05,
+      "num_observed": 50,
+      "num_unobserved": 950,
+      "t_snap_ms": 398.686,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 960.372,
+      "inference_time_ms": 20.031,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 39779.7116,
+          "observed_sse": 15230.1773,
+          "censored_penalty": 24549.5342,
+          "estimated_t0": 240.464,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 473,
+          "rank": 2,
+          "loss": 39780.5375,
+          "observed_sse": 15231.1658,
+          "censored_penalty": 24549.3717,
+          "estimated_t0": 240.5218,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 471,
+          "rank": 3,
+          "loss": 39782.1213,
+          "observed_sse": 15229.8322,
+          "censored_penalty": 24552.2891,
+          "estimated_t0": 240.4466,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 615,
+          "rank": 4,
+          "loss": 39782.7966,
+          "observed_sse": 15227.0107,
+          "censored_penalty": 24555.7859,
+          "estimated_t0": 240.3179,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 418,
+          "rank": 5,
+          "loss": 39783.8272,
+          "observed_sse": 15233.1971,
+          "censored_penalty": 24550.6301,
+          "estimated_t0": 240.5142,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 713,
+          "rank": 6,
+          "loss": 39783.9757,
+          "observed_sse": 15235.3622,
+          "censored_penalty": 24548.6135,
+          "estimated_t0": 240.5446,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 264,
+          "rank": 7,
+          "loss": 39784.1096,
+          "observed_sse": 15231.3409,
+          "censored_penalty": 24552.7688,
+          "estimated_t0": 240.4872,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 726,
+          "rank": 8,
+          "loss": 39784.1965,
+          "observed_sse": 15227.0945,
+          "censored_penalty": 24557.1021,
+          "estimated_t0": 240.1243,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 608,
+          "rank": 9,
+          "loss": 39786.4072,
+          "observed_sse": 15237.2496,
+          "censored_penalty": 24549.1576,
+          "estimated_t0": 240.4674,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 595,
+          "rank": 10,
+          "loss": 39786.818,
+          "observed_sse": 15229.6809,
+          "censored_penalty": 24557.1371,
+          "estimated_t0": 240.1932,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.05,
+      "num_observed": 49,
+      "num_unobserved": 951,
+      "t_snap_ms": 398.686,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 726,
+      "true_source_rank": 13,
+      "top1_hit": false,
+      "top3_hit": false,
+      "top5_hit": false,
+      "hop_error": 3,
+      "time_error_ms": 964.956,
+      "inference_time_ms": 22.254,
+      "top_candidates": [
+        {
+          "node_id": 726,
+          "rank": 1,
+          "loss": 37363.7825,
+          "observed_sse": 14325.4977,
+          "censored_penalty": 23038.2847,
+          "estimated_t0": 245.0484,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 615,
+          "rank": 2,
+          "loss": 37366.3514,
+          "observed_sse": 14327.7948,
+          "censored_penalty": 23038.5566,
+          "estimated_t0": 245.2371,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 473,
+          "rank": 3,
+          "loss": 37367.224,
+          "observed_sse": 14333.756,
+          "censored_penalty": 23033.468,
+          "estimated_t0": 245.4376,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 595,
+          "rank": 4,
+          "loss": 37367.2368,
+          "observed_sse": 14328.6109,
+          "censored_penalty": 23038.626,
+          "estimated_t0": 245.1164,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 471,
+          "rank": 5,
+          "loss": 37367.844,
+          "observed_sse": 14331.8846,
+          "censored_penalty": 23035.9594,
+          "estimated_t0": 245.3635,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 887,
+          "rank": 6,
+          "loss": 37369.7017,
+          "observed_sse": 14340.968,
+          "censored_penalty": 23028.7337,
+          "estimated_t0": 244.4695,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 264,
+          "rank": 7,
+          "loss": 37369.8489,
+          "observed_sse": 14333.4249,
+          "censored_penalty": 23036.424,
+          "estimated_t0": 245.4041,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 406,
+          "rank": 8,
+          "loss": 37370.7168,
+          "observed_sse": 14333.5065,
+          "censored_penalty": 23037.2103,
+          "estimated_t0": 245.248,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 576,
+          "rank": 9,
+          "loss": 37372.1071,
+          "observed_sse": 14332.4179,
+          "censored_penalty": 23039.6893,
+          "estimated_t0": 245.07,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 713,
+          "rank": 10,
+          "loss": 37372.2316,
+          "observed_sse": 14338.9225,
+          "censored_penalty": 23033.3091,
+          "estimated_t0": 245.4586,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.1,
+      "num_observed": 100,
+      "num_unobserved": 900,
+      "t_snap_ms": 415.243,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 473,
+      "true_source_rank": 2,
+      "top1_hit": false,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 3,
+      "time_error_ms": 1043.144,
+      "inference_time_ms": 22.819,
+      "top_candidates": [
+        {
+          "node_id": 473,
+          "rank": 1,
+          "loss": 22668.0343,
+          "observed_sse": 14473.545,
+          "censored_penalty": 8194.4893,
+          "estimated_t0": 323.2368,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 2,
+          "rank": 2,
+          "loss": 22668.0523,
+          "observed_sse": 14471.379,
+          "censored_penalty": 8196.6733,
+          "estimated_t0": 323.1687,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 471,
+          "rank": 3,
+          "loss": 22668.675,
+          "observed_sse": 14475.1522,
+          "censored_penalty": 8193.5229,
+          "estimated_t0": 323.1753,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 615,
+          "rank": 4,
+          "loss": 22669.1211,
+          "observed_sse": 14474.3553,
+          "censored_penalty": 8194.7658,
+          "estimated_t0": 323.0509,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 264,
+          "rank": 5,
+          "loss": 22669.8583,
+          "observed_sse": 14475.5621,
+          "censored_penalty": 8194.2962,
+          "estimated_t0": 323.2135,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 418,
+          "rank": 6,
+          "loss": 22670.141,
+          "observed_sse": 14473.2706,
+          "censored_penalty": 8196.8704,
+          "estimated_t0": 323.2212,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 713,
+          "rank": 7,
+          "loss": 22670.2143,
+          "observed_sse": 14473.2034,
+          "censored_penalty": 8197.0108,
+          "estimated_t0": 323.2447,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 726,
+          "rank": 8,
+          "loss": 22670.6736,
+          "observed_sse": 14472.6635,
+          "censored_penalty": 8198.0101,
+          "estimated_t0": 322.8452,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 608,
+          "rank": 9,
+          "loss": 22671.534,
+          "observed_sse": 14473.9147,
+          "censored_penalty": 8197.6192,
+          "estimated_t0": 323.1662,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 155,
+          "rank": 10,
+          "loss": 22671.8226,
+          "observed_sse": 14473.5986,
+          "censored_penalty": 8198.224,
+          "estimated_t0": 323.1778,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.1,
+      "num_observed": 99,
+      "num_unobserved": 901,
+      "t_snap_ms": 415.243,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 726,
+      "true_source_rank": 14,
+      "top1_hit": false,
+      "top3_hit": false,
+      "top5_hit": false,
+      "hop_error": 3,
+      "time_error_ms": 1046.026,
+      "inference_time_ms": 21.857,
+      "top_candidates": [
+        {
+          "node_id": 726,
+          "rank": 1,
+          "loss": 21163.9672,
+          "observed_sse": 13547.7551,
+          "censored_penalty": 7616.2121,
+          "estimated_t0": 326.118,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 615,
+          "rank": 2,
+          "loss": 21164.4806,
+          "observed_sse": 13550.9518,
+          "censored_penalty": 7613.5288,
+          "estimated_t0": 326.3214,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 473,
+          "rank": 3,
+          "loss": 21165.0196,
+          "observed_sse": 13551.3855,
+          "censored_penalty": 7613.6341,
+          "estimated_t0": 326.5054,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 471,
+          "rank": 4,
+          "loss": 21165.16,
+          "observed_sse": 13552.5827,
+          "censored_penalty": 7612.5772,
+          "estimated_t0": 326.4445,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 595,
+          "rank": 5,
+          "loss": 21165.8226,
+          "observed_sse": 13548.374,
+          "censored_penalty": 7617.4486,
+          "estimated_t0": 326.1806,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 887,
+          "rank": 6,
+          "loss": 21166.0522,
+          "observed_sse": 13553.2514,
+          "censored_penalty": 7612.8009,
+          "estimated_t0": 325.5267,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 264,
+          "rank": 7,
+          "loss": 21166.3397,
+          "observed_sse": 13553.0131,
+          "censored_penalty": 7613.3265,
+          "estimated_t0": 326.4827,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 406,
+          "rank": 8,
+          "loss": 21166.5379,
+          "observed_sse": 13553.6939,
+          "censored_penalty": 7612.844,
+          "estimated_t0": 326.3316,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 417,
+          "rank": 9,
+          "loss": 21166.7897,
+          "observed_sse": 13559.072,
+          "censored_penalty": 7607.7177,
+          "estimated_t0": 325.3375,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 802,
+          "rank": 10,
+          "loss": 21167.8596,
+          "observed_sse": 13554.8148,
+          "censored_penalty": 7613.0449,
+          "estimated_t0": 326.409,
+          "hop_distance_to_true_source": 4
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.2,
+      "num_observed": 200,
+      "num_unobserved": 800,
+      "t_snap_ms": 427.474,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 1092.002,
+      "inference_time_ms": 25.844,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 12532.5297,
+          "observed_sse": 9633.6101,
+          "censored_penalty": 2898.9197,
+          "estimated_t0": 372.0948,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 473,
+          "rank": 2,
+          "loss": 12532.7518,
+          "observed_sse": 9633.0075,
+          "censored_penalty": 2899.7443,
+          "estimated_t0": 372.146,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 726,
+          "rank": 3,
+          "loss": 12533.0866,
+          "observed_sse": 9636.3013,
+          "censored_penalty": 2896.7853,
+          "estimated_t0": 371.794,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 471,
+          "rank": 4,
+          "loss": 12533.0956,
+          "observed_sse": 9633.4368,
+          "censored_penalty": 2899.6588,
+          "estimated_t0": 372.0803,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 615,
+          "rank": 5,
+          "loss": 12533.2164,
+          "observed_sse": 9633.4859,
+          "censored_penalty": 2899.7306,
+          "estimated_t0": 371.9616,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 264,
+          "rank": 6,
+          "loss": 12533.4926,
+          "observed_sse": 9634.3389,
+          "censored_penalty": 2899.1537,
+          "estimated_t0": 372.1261,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 418,
+          "rank": 7,
+          "loss": 12533.7994,
+          "observed_sse": 9633.9618,
+          "censored_penalty": 2899.8375,
+          "estimated_t0": 372.1416,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 681,
+          "rank": 8,
+          "loss": 12533.8092,
+          "observed_sse": 9637.311,
+          "censored_penalty": 2896.4983,
+          "estimated_t0": 372.0916,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 713,
+          "rank": 9,
+          "loss": 12533.988,
+          "observed_sse": 9633.6187,
+          "censored_penalty": 2900.3694,
+          "estimated_t0": 372.1618,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 595,
+          "rank": 10,
+          "loss": 12534.0086,
+          "observed_sse": 9636.4487,
+          "censored_penalty": 2897.56,
+          "estimated_t0": 371.8572,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.2,
+      "num_observed": 199,
+      "num_unobserved": 801,
+      "t_snap_ms": 427.474,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 726,
+      "true_source_rank": 15,
+      "top1_hit": false,
+      "top3_hit": false,
+      "top5_hit": false,
+      "hop_error": 3,
+      "time_error_ms": 1093.576,
+      "inference_time_ms": 37.893,
+      "top_candidates": [
+        {
+          "node_id": 726,
+          "rank": 1,
+          "loss": 11680.908,
+          "observed_sse": 8982.2512,
+          "censored_penalty": 2698.6567,
+          "estimated_t0": 373.6681,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 887,
+          "rank": 2,
+          "loss": 11681.8142,
+          "observed_sse": 8984.0251,
+          "censored_penalty": 2697.7892,
+          "estimated_t0": 373.0659,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 595,
+          "rank": 3,
+          "loss": 11682.0363,
+          "observed_sse": 8982.5982,
+          "censored_penalty": 2699.438,
+          "estimated_t0": 373.7311,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 417,
+          "rank": 4,
+          "loss": 11682.0731,
+          "observed_sse": 8984.9603,
+          "censored_penalty": 2697.1128,
+          "estimated_t0": 372.8555,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 615,
+          "rank": 5,
+          "loss": 11682.0802,
+          "observed_sse": 8980.4126,
+          "censored_penalty": 2701.6675,
+          "estimated_t0": 373.8344,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 473,
+          "rank": 6,
+          "loss": 11682.4568,
+          "observed_sse": 8980.6509,
+          "censored_penalty": 2701.806,
+          "estimated_t0": 374.0179,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 471,
+          "rank": 7,
+          "loss": 11682.5393,
+          "observed_sse": 8980.8552,
+          "censored_penalty": 2701.6841,
+          "estimated_t0": 373.9525,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 673,
+          "rank": 8,
+          "loss": 11682.7428,
+          "observed_sse": 8987.2422,
+          "censored_penalty": 2695.5006,
+          "estimated_t0": 373.8277,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 264,
+          "rank": 9,
+          "loss": 11682.9363,
+          "observed_sse": 8981.7426,
+          "censored_penalty": 2701.1937,
+          "estimated_t0": 373.9983,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 681,
+          "rank": 10,
+          "loss": 11683.0619,
+          "observed_sse": 8984.4731,
+          "censored_penalty": 2698.5888,
+          "estimated_t0": 373.9641,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.3,
+      "num_observed": 300,
+      "num_unobserved": 700,
+      "t_snap_ms": 444.524,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 726,
+      "true_source_rank": 2,
+      "top1_hit": false,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 3,
+      "time_error_ms": 1111.979,
+      "inference_time_ms": 24.779,
+      "top_candidates": [
+        {
+          "node_id": 726,
+          "rank": 1,
+          "loss": 9816.7217,
+          "observed_sse": 7256.8306,
+          "censored_penalty": 2559.8912,
+          "estimated_t0": 392.0713,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 2,
+          "rank": 2,
+          "loss": 9816.9056,
+          "observed_sse": 7255.2392,
+          "censored_penalty": 2561.6664,
+          "estimated_t0": 392.3758,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 887,
+          "rank": 3,
+          "loss": 9817.2711,
+          "observed_sse": 7258.7956,
+          "censored_penalty": 2558.4755,
+          "estimated_t0": 391.4722,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 681,
+          "rank": 4,
+          "loss": 9817.4551,
+          "observed_sse": 7256.858,
+          "censored_penalty": 2560.5971,
+          "estimated_t0": 392.3619,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 595,
+          "rank": 5,
+          "loss": 9817.6511,
+          "observed_sse": 7256.8953,
+          "censored_penalty": 2560.7559,
+          "estimated_t0": 392.1343,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 366,
+          "rank": 6,
+          "loss": 9817.7662,
+          "observed_sse": 7258.8462,
+          "censored_penalty": 2558.92,
+          "estimated_t0": 392.1807,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 615,
+          "rank": 7,
+          "loss": 9817.7719,
+          "observed_sse": 7255.2814,
+          "censored_penalty": 2562.4905,
+          "estimated_t0": 392.2429,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 473,
+          "rank": 8,
+          "loss": 9818.0061,
+          "observed_sse": 7254.0536,
+          "censored_penalty": 2563.9525,
+          "estimated_t0": 392.4173,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 471,
+          "rank": 9,
+          "loss": 9818.197,
+          "observed_sse": 7254.3694,
+          "censored_penalty": 2563.8276,
+          "estimated_t0": 392.3518,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 309,
+          "rank": 10,
+          "loss": 9818.2451,
+          "observed_sse": 7259.2154,
+          "censored_penalty": 2559.0297,
+          "estimated_t0": 392.0342,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.3,
+      "num_observed": 299,
+      "num_unobserved": 701,
+      "t_snap_ms": 444.524,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 887,
+      "true_source_rank": 19,
+      "top1_hit": false,
+      "top3_hit": false,
+      "top5_hit": false,
+      "hop_error": 1,
+      "time_error_ms": 1112.696,
+      "inference_time_ms": 25.838,
+      "top_candidates": [
+        {
+          "node_id": 887,
+          "rank": 1,
+          "loss": 9190.6171,
+          "observed_sse": 6763.478,
+          "censored_penalty": 2427.1391,
+          "estimated_t0": 392.7882,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 726,
+          "rank": 2,
+          "loss": 9190.8593,
+          "observed_sse": 6762.216,
+          "censored_penalty": 2428.6433,
+          "estimated_t0": 393.3864,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 417,
+          "rank": 3,
+          "loss": 9191.5009,
+          "observed_sse": 6762.8457,
+          "censored_penalty": 2428.6552,
+          "estimated_t0": 392.5619,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 595,
+          "rank": 4,
+          "loss": 9191.9303,
+          "observed_sse": 6762.4209,
+          "censored_penalty": 2429.5094,
+          "estimated_t0": 393.4493,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 309,
+          "rank": 5,
+          "loss": 9192.1243,
+          "observed_sse": 6764.3629,
+          "censored_penalty": 2427.7614,
+          "estimated_t0": 393.3497,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 29,
+          "rank": 6,
+          "loss": 9192.5086,
+          "observed_sse": 6770.3334,
+          "censored_penalty": 2422.1751,
+          "estimated_t0": 393.6216,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 673,
+          "rank": 7,
+          "loss": 9192.514,
+          "observed_sse": 6763.1971,
+          "censored_penalty": 2429.3168,
+          "estimated_t0": 393.5169,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 681,
+          "rank": 8,
+          "loss": 9192.5918,
+          "observed_sse": 6763.1077,
+          "censored_penalty": 2429.484,
+          "estimated_t0": 393.6759,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 966,
+          "rank": 9,
+          "loss": 9192.6127,
+          "observed_sse": 6770.5987,
+          "censored_penalty": 2422.014,
+          "estimated_t0": 393.5789,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 615,
+          "rank": 10,
+          "loss": 9192.6392,
+          "observed_sse": 6761.3455,
+          "censored_penalty": 2431.2937,
+          "estimated_t0": 393.5572,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.5,
+      "num_observed": 500,
+      "num_unobserved": 500,
+      "t_snap_ms": 457.993,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 726,
+      "true_source_rank": 3,
+      "top1_hit": false,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 3,
+      "time_error_ms": 1134.976,
+      "inference_time_ms": 28.077,
+      "top_candidates": [
+        {
+          "node_id": 726,
+          "rank": 1,
+          "loss": 6841.0291,
+          "observed_sse": 5154.9019,
+          "censored_penalty": 1686.1273,
+          "estimated_t0": 415.0681,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 887,
+          "rank": 2,
+          "loss": 6841.1534,
+          "observed_sse": 5155.4663,
+          "censored_penalty": 1685.687,
+          "estimated_t0": 414.4619,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 2,
+          "rank": 3,
+          "loss": 6841.2437,
+          "observed_sse": 5154.2742,
+          "censored_penalty": 1686.9695,
+          "estimated_t0": 415.3798,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 966,
+          "rank": 4,
+          "loss": 6841.3805,
+          "observed_sse": 5159.407,
+          "censored_penalty": 1681.9735,
+          "estimated_t0": 415.2387,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 615,
+          "rank": 5,
+          "loss": 6841.4818,
+          "observed_sse": 5154.7267,
+          "censored_penalty": 1686.755,
+          "estimated_t0": 415.2539,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 29,
+          "rank": 6,
+          "loss": 6841.4919,
+          "observed_sse": 5159.1259,
+          "censored_penalty": 1682.3661,
+          "estimated_t0": 415.2802,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 681,
+          "rank": 7,
+          "loss": 6841.6506,
+          "observed_sse": 5154.9267,
+          "censored_penalty": 1686.7239,
+          "estimated_t0": 415.3601,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 595,
+          "rank": 8,
+          "loss": 6841.7142,
+          "observed_sse": 5155.1574,
+          "censored_penalty": 1686.5568,
+          "estimated_t0": 415.1346,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 11,
+          "rank": 9,
+          "loss": 6841.7733,
+          "observed_sse": 5162.5223,
+          "censored_penalty": 1679.251,
+          "estimated_t0": 414.9398,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 309,
+          "rank": 10,
+          "loss": 6841.8034,
+          "observed_sse": 5156.0383,
+          "censored_penalty": 1685.7651,
+          "estimated_t0": 415.0273,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.5,
+      "num_observed": 499,
+      "num_unobserved": 501,
+      "t_snap_ms": 457.993,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 966,
+      "true_source_rank": 32,
+      "top1_hit": false,
+      "top3_hit": false,
+      "top5_hit": false,
+      "hop_error": 4,
+      "time_error_ms": 1135.981,
+      "inference_time_ms": 28.077,
+      "top_candidates": [
+        {
+          "node_id": 966,
+          "rank": 1,
+          "loss": 6435.1384,
+          "observed_sse": 4820.941,
+          "censored_penalty": 1614.1974,
+          "estimated_t0": 416.0739,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 29,
+          "rank": 2,
+          "loss": 6435.3548,
+          "observed_sse": 4820.7551,
+          "censored_penalty": 1614.5997,
+          "estimated_t0": 416.1153,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 11,
+          "rank": 3,
+          "loss": 6435.3663,
+          "observed_sse": 4823.868,
+          "censored_penalty": 1611.4983,
+          "estimated_t0": 415.7753,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 887,
+          "rank": 4,
+          "loss": 6435.4041,
+          "observed_sse": 4817.4815,
+          "censored_penalty": 1617.9225,
+          "estimated_t0": 415.2966,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 339,
+          "rank": 5,
+          "loss": 6435.6377,
+          "observed_sse": 4823.6278,
+          "censored_penalty": 1612.01,
+          "estimated_t0": 415.998,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 726,
+          "rank": 6,
+          "loss": 6435.7917,
+          "observed_sse": 4817.3535,
+          "censored_penalty": 1618.4382,
+          "estimated_t0": 415.9023,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 658,
+          "rank": 7,
+          "loss": 6435.8094,
+          "observed_sse": 4822.4262,
+          "censored_penalty": 1613.3832,
+          "estimated_t0": 416.0109,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 417,
+          "rank": 8,
+          "loss": 6436.0217,
+          "observed_sse": 4817.7865,
+          "censored_penalty": 1618.2352,
+          "estimated_t0": 415.0791,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 309,
+          "rank": 9,
+          "loss": 6436.3977,
+          "observed_sse": 4818.3427,
+          "censored_penalty": 1618.055,
+          "estimated_t0": 415.8616,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 200,
+          "rank": 10,
+          "loss": 6436.4112,
+          "observed_sse": 4822.0138,
+          "censored_penalty": 1614.3975,
+          "estimated_t0": 415.8381,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.8,
+      "num_observed": 800,
+      "num_unobserved": 200,
+      "t_snap_ms": 466.507,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 726,
+      "true_source_rank": 8,
+      "top1_hit": false,
+      "top3_hit": false,
+      "top5_hit": false,
+      "hop_error": 3,
+      "time_error_ms": 1151.782,
+      "inference_time_ms": 21.19,
+      "top_candidates": [
+        {
+          "node_id": 726,
+          "rank": 1,
+          "loss": 4766.966,
+          "observed_sse": 3695.0243,
+          "censored_penalty": 1071.9418,
+          "estimated_t0": 431.8743,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 155,
+          "rank": 2,
+          "loss": 4767.2327,
+          "observed_sse": 3695.7441,
+          "censored_penalty": 1071.4886,
+          "estimated_t0": 432.2094,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 859,
+          "rank": 3,
+          "loss": 4767.2926,
+          "observed_sse": 3696.7287,
+          "censored_penalty": 1070.5639,
+          "estimated_t0": 432.1031,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 309,
+          "rank": 4,
+          "loss": 4767.4368,
+          "observed_sse": 3695.6361,
+          "censored_penalty": 1071.8007,
+          "estimated_t0": 431.8317,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 339,
+          "rank": 5,
+          "loss": 4767.4943,
+          "observed_sse": 3697.7097,
+          "censored_penalty": 1069.7847,
+          "estimated_t0": 431.9367,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 11,
+          "rank": 6,
+          "loss": 4767.5912,
+          "observed_sse": 3697.7301,
+          "censored_penalty": 1069.8611,
+          "estimated_t0": 431.7105,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 595,
+          "rank": 7,
+          "loss": 4767.668,
+          "observed_sse": 3695.2461,
+          "censored_penalty": 1072.4219,
+          "estimated_t0": 431.9419,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 2,
+          "rank": 8,
+          "loss": 4767.793,
+          "observed_sse": 3694.7141,
+          "censored_penalty": 1073.079,
+          "estimated_t0": 432.1876,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 473,
+          "rank": 9,
+          "loss": 4767.8052,
+          "observed_sse": 3695.0815,
+          "censored_penalty": 1072.7237,
+          "estimated_t0": 432.246,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 926,
+          "rank": 10,
+          "loss": 4767.8187,
+          "observed_sse": 3696.2799,
+          "censored_penalty": 1071.5388,
+          "estimated_t0": 431.8805,
+          "hop_distance_to_true_source": 4
+        }
+      ]
+    },
+    {
+      "target_block": "B1",
+      "coverage_fraction": 0.8,
+      "num_observed": 799,
+      "num_unobserved": 201,
+      "t_snap_ms": 466.507,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 11,
+      "true_source_rank": 32,
+      "top1_hit": false,
+      "top3_hit": false,
+      "top5_hit": false,
+      "hop_error": 4,
+      "time_error_ms": 1152.161,
+      "inference_time_ms": 20.968,
+      "top_candidates": [
+        {
+          "node_id": 11,
+          "rank": 1,
+          "loss": 4501.3794,
+          "observed_sse": 3466.6851,
+          "censored_penalty": 1034.6942,
+          "estimated_t0": 432.2533,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 339,
+          "rank": 2,
+          "loss": 4501.3867,
+          "observed_sse": 3466.7397,
+          "censored_penalty": 1034.6469,
+          "estimated_t0": 432.4793,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 726,
+          "rank": 3,
+          "loss": 4501.6529,
+          "observed_sse": 3464.6653,
+          "censored_penalty": 1036.9876,
+          "estimated_t0": 432.4163,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 309,
+          "rank": 4,
+          "loss": 4501.9966,
+          "observed_sse": 3465.1828,
+          "censored_penalty": 1036.8138,
+          "estimated_t0": 432.3738,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 859,
+          "rank": 5,
+          "loss": 4502.2578,
+          "observed_sse": 3466.5515,
+          "censored_penalty": 1035.7062,
+          "estimated_t0": 432.6448,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 411,
+          "rank": 6,
+          "loss": 4502.3344,
+          "observed_sse": 3467.9252,
+          "censored_penalty": 1034.4092,
+          "estimated_t0": 432.2512,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 595,
+          "rank": 7,
+          "loss": 4502.4174,
+          "observed_sse": 3464.9401,
+          "censored_penalty": 1037.4773,
+          "estimated_t0": 432.4838,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 790,
+          "rank": 8,
+          "loss": 4502.4214,
+          "observed_sse": 3468.6594,
+          "censored_penalty": 1033.7621,
+          "estimated_t0": 432.1455,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 200,
+          "rank": 9,
+          "loss": 4502.5348,
+          "observed_sse": 3466.2704,
+          "censored_penalty": 1036.2644,
+          "estimated_t0": 432.3293,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 155,
+          "rank": 10,
+          "loss": 4502.5408,
+          "observed_sse": 3465.8292,
+          "censored_penalty": 1036.7116,
+          "estimated_t0": 432.7508,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.05,
+      "num_observed": 50,
+      "num_unobserved": 950,
+      "t_snap_ms": 551.715,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 385.331,
+      "inference_time_ms": 22.308,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 57012.3329,
+          "observed_sse": 15453.8397,
+          "censored_penalty": 41558.4931,
+          "estimated_t0": 346.309,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 905,
+          "rank": 2,
+          "loss": 57014.2635,
+          "observed_sse": 15446.7599,
+          "censored_penalty": 41567.5036,
+          "estimated_t0": 346.2227,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 906,
+          "rank": 3,
+          "loss": 57020.1829,
+          "observed_sse": 15447.185,
+          "censored_penalty": 41572.9979,
+          "estimated_t0": 346.1804,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 31,
+          "rank": 4,
+          "loss": 57026.5482,
+          "observed_sse": 15452.5614,
+          "censored_penalty": 41573.9868,
+          "estimated_t0": 345.9728,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 686,
+          "rank": 5,
+          "loss": 57033.5382,
+          "observed_sse": 15454.866,
+          "censored_penalty": 41578.6722,
+          "estimated_t0": 345.7701,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 58,
+          "rank": 6,
+          "loss": 57034.192,
+          "observed_sse": 15446.6091,
+          "censored_penalty": 41587.5829,
+          "estimated_t0": 346.1214,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 366,
+          "rank": 7,
+          "loss": 57036.1699,
+          "observed_sse": 15454.218,
+          "censored_penalty": 41581.9519,
+          "estimated_t0": 346.0404,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 80,
+          "rank": 8,
+          "loss": 57036.4352,
+          "observed_sse": 15453.4903,
+          "censored_penalty": 41582.9449,
+          "estimated_t0": 345.9213,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 418,
+          "rank": 9,
+          "loss": 57039.3821,
+          "observed_sse": 15459.0179,
+          "censored_penalty": 41580.3643,
+          "estimated_t0": 346.3116,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 213,
+          "rank": 10,
+          "loss": 57039.9869,
+          "observed_sse": 15460.5637,
+          "censored_penalty": 41579.4232,
+          "estimated_t0": 346.3485,
+          "hop_distance_to_true_source": 1
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.05,
+      "num_observed": 49,
+      "num_unobserved": 951,
+      "t_snap_ms": 551.715,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 905,
+      "true_source_rank": 2,
+      "top1_hit": false,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 1,
+      "time_error_ms": 378.346,
+      "inference_time_ms": 22.413,
+      "top_candidates": [
+        {
+          "node_id": 905,
+          "rank": 1,
+          "loss": 51997.1202,
+          "observed_sse": 13262.2296,
+          "censored_penalty": 38734.8906,
+          "estimated_t0": 353.2935,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 2,
+          "rank": 2,
+          "loss": 51999.2557,
+          "observed_sse": 13271.7242,
+          "censored_penalty": 38727.5315,
+          "estimated_t0": 353.3766,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 686,
+          "rank": 3,
+          "loss": 52001.7588,
+          "observed_sse": 13261.4146,
+          "censored_penalty": 38740.3442,
+          "estimated_t0": 352.8537,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 906,
+          "rank": 4,
+          "loss": 52002.5169,
+          "observed_sse": 13262.4519,
+          "censored_penalty": 38740.065,
+          "estimated_t0": 353.2514,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 31,
+          "rank": 5,
+          "loss": 52005.2412,
+          "observed_sse": 13265.5948,
+          "censored_penalty": 38739.6464,
+          "estimated_t0": 353.0472,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 887,
+          "rank": 6,
+          "loss": 52011.9846,
+          "observed_sse": 13260.3372,
+          "censored_penalty": 38751.6474,
+          "estimated_t0": 352.3927,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 213,
+          "rank": 7,
+          "loss": 52012.1028,
+          "observed_sse": 13269.6304,
+          "censored_penalty": 38742.4724,
+          "estimated_t0": 353.4287,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 80,
+          "rank": 8,
+          "loss": 52013.3211,
+          "observed_sse": 13265.5925,
+          "censored_penalty": 38747.7286,
+          "estimated_t0": 352.997,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 58,
+          "rank": 9,
+          "loss": 52014.6972,
+          "observed_sse": 13261.0464,
+          "censored_penalty": 38753.6507,
+          "estimated_t0": 353.1936,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 366,
+          "rank": 10,
+          "loss": 52017.0048,
+          "observed_sse": 13268.7941,
+          "censored_penalty": 38748.2107,
+          "estimated_t0": 353.1126,
+          "hop_distance_to_true_source": 1
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.1,
+      "num_observed": 100,
+      "num_unobserved": 900,
+      "t_snap_ms": 619.18,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 263.727,
+      "inference_time_ms": 23.04,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 45203.8702,
+          "observed_sse": 22789.0785,
+          "censored_penalty": 22414.7917,
+          "estimated_t0": 467.9133,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 905,
+          "rank": 2,
+          "loss": 45206.4944,
+          "observed_sse": 22785.1413,
+          "censored_penalty": 22421.3531,
+          "estimated_t0": 467.8283,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 906,
+          "rank": 3,
+          "loss": 45210.4262,
+          "observed_sse": 22786.5527,
+          "censored_penalty": 22423.8735,
+          "estimated_t0": 467.7911,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 31,
+          "rank": 4,
+          "loss": 45212.7171,
+          "observed_sse": 22789.2909,
+          "censored_penalty": 22423.4261,
+          "estimated_t0": 467.5872,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 686,
+          "rank": 5,
+          "loss": 45218.8198,
+          "observed_sse": 22784.945,
+          "censored_penalty": 22433.8748,
+          "estimated_t0": 467.3641,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 6,
+          "loss": 45218.913,
+          "observed_sse": 22796.908,
+          "censored_penalty": 22422.0051,
+          "estimated_t0": 467.9799,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 80,
+          "rank": 7,
+          "loss": 45219.2421,
+          "observed_sse": 22789.7398,
+          "censored_penalty": 22429.5023,
+          "estimated_t0": 467.5383,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 366,
+          "rank": 8,
+          "loss": 45219.3191,
+          "observed_sse": 22793.9167,
+          "censored_penalty": 22425.4024,
+          "estimated_t0": 467.6674,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 58,
+          "rank": 9,
+          "loss": 45222.323,
+          "observed_sse": 22783.4435,
+          "censored_penalty": 22438.8796,
+          "estimated_t0": 467.7211,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 418,
+          "rank": 10,
+          "loss": 45222.3346,
+          "observed_sse": 22796.3721,
+          "censored_penalty": 22425.9625,
+          "estimated_t0": 467.9333,
+          "hop_distance_to_true_source": 1
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.1,
+      "num_observed": 99,
+      "num_unobserved": 901,
+      "t_snap_ms": 619.18,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 259.0,
+      "inference_time_ms": 23.128,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 41807.7938,
+          "observed_sse": 20785.3882,
+          "censored_penalty": 21022.4056,
+          "estimated_t0": 472.6397,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 905,
+          "rank": 2,
+          "loss": 41808.1327,
+          "observed_sse": 20779.8962,
+          "censored_penalty": 21028.2365,
+          "estimated_t0": 472.5563,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 906,
+          "rank": 3,
+          "loss": 41811.742,
+          "observed_sse": 20781.132,
+          "censored_penalty": 21030.6099,
+          "estimated_t0": 472.5193,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 31,
+          "rank": 4,
+          "loss": 41811.9489,
+          "observed_sse": 20782.3122,
+          "censored_penalty": 21029.6367,
+          "estimated_t0": 472.3171,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 686,
+          "rank": 5,
+          "loss": 41812.1354,
+          "observed_sse": 20773.796,
+          "censored_penalty": 21038.3395,
+          "estimated_t0": 472.0983,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 6,
+          "loss": 41814.3877,
+          "observed_sse": 20787.1112,
+          "censored_penalty": 21027.2765,
+          "estimated_t0": 472.7128,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 80,
+          "rank": 7,
+          "loss": 41817.4036,
+          "observed_sse": 20782.1118,
+          "censored_penalty": 21035.2918,
+          "estimated_t0": 472.2689,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 848,
+          "rank": 8,
+          "loss": 41817.5729,
+          "observed_sse": 20791.5529,
+          "censored_penalty": 21026.02,
+          "estimated_t0": 472.5995,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 887,
+          "rank": 9,
+          "loss": 41818.1073,
+          "observed_sse": 20786.6115,
+          "censored_penalty": 21031.4958,
+          "estimated_t0": 471.6858,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 366,
+          "rank": 10,
+          "loss": 41819.7105,
+          "observed_sse": 20787.8628,
+          "censored_penalty": 21031.8477,
+          "estimated_t0": 472.3964,
+          "hop_distance_to_true_source": 1
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.2,
+      "num_observed": 200,
+      "num_unobserved": 800,
+      "t_snap_ms": 656.757,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 175.056,
+      "inference_time_ms": 23.231,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 29031.4826,
+          "observed_sse": 19305.7436,
+          "censored_penalty": 9725.739,
+          "estimated_t0": 556.5843,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 905,
+          "rank": 2,
+          "loss": 29033.7721,
+          "observed_sse": 19305.331,
+          "censored_penalty": 9728.4412,
+          "estimated_t0": 556.5079,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 31,
+          "rank": 3,
+          "loss": 29035.9154,
+          "observed_sse": 19309.7421,
+          "censored_penalty": 9726.1733,
+          "estimated_t0": 556.2823,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 906,
+          "rank": 4,
+          "loss": 29036.3244,
+          "observed_sse": 19306.0948,
+          "censored_penalty": 9730.2297,
+          "estimated_t0": 556.4711,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 5,
+          "loss": 29036.7154,
+          "observed_sse": 19317.6641,
+          "censored_penalty": 9719.0513,
+          "estimated_t0": 556.6996,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 686,
+          "rank": 6,
+          "loss": 29039.3833,
+          "observed_sse": 19311.9002,
+          "censored_penalty": 9727.4831,
+          "estimated_t0": 556.0853,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 80,
+          "rank": 7,
+          "loss": 29039.4345,
+          "observed_sse": 19312.3887,
+          "censored_penalty": 9727.0457,
+          "estimated_t0": 556.2482,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 848,
+          "rank": 8,
+          "loss": 29039.5498,
+          "observed_sse": 19319.4388,
+          "censored_penalty": 9720.1111,
+          "estimated_t0": 556.5781,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 366,
+          "rank": 9,
+          "loss": 29040.1758,
+          "observed_sse": 19311.6857,
+          "censored_penalty": 9728.4901,
+          "estimated_t0": 556.3591,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 961,
+          "rank": 10,
+          "loss": 29042.0331,
+          "observed_sse": 19320.432,
+          "censored_penalty": 9721.6011,
+          "estimated_t0": 556.6702,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.2,
+      "num_observed": 199,
+      "num_unobserved": 801,
+      "t_snap_ms": 656.757,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 172.259,
+      "inference_time_ms": 23.73,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 27020.5046,
+          "observed_sse": 17838.221,
+          "censored_penalty": 9182.2837,
+          "estimated_t0": 559.3812,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 213,
+          "rank": 2,
+          "loss": 27021.2397,
+          "observed_sse": 17846.2851,
+          "censored_penalty": 9174.9546,
+          "estimated_t0": 559.5,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 905,
+          "rank": 3,
+          "loss": 27021.569,
+          "observed_sse": 17836.8651,
+          "censored_penalty": 9184.7039,
+          "estimated_t0": 559.3057,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 31,
+          "rank": 4,
+          "loss": 27022.4265,
+          "observed_sse": 17840.1663,
+          "censored_penalty": 9182.2603,
+          "estimated_t0": 559.0811,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 686,
+          "rank": 5,
+          "loss": 27022.739,
+          "observed_sse": 17839.759,
+          "censored_penalty": 9182.9799,
+          "estimated_t0": 558.8863,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 848,
+          "rank": 6,
+          "loss": 27023.038,
+          "observed_sse": 17847.2334,
+          "censored_penalty": 9175.8046,
+          "estimated_t0": 559.3793,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 906,
+          "rank": 7,
+          "loss": 27023.9343,
+          "observed_sse": 17837.5191,
+          "censored_penalty": 9186.4152,
+          "estimated_t0": 559.269,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 80,
+          "rank": 8,
+          "loss": 27025.3652,
+          "observed_sse": 17842.3585,
+          "censored_penalty": 9183.0067,
+          "estimated_t0": 559.0473,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 961,
+          "rank": 9,
+          "loss": 27026.1466,
+          "observed_sse": 17848.7791,
+          "censored_penalty": 9177.3674,
+          "estimated_t0": 559.4708,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 701,
+          "rank": 10,
+          "loss": 27026.5087,
+          "observed_sse": 17847.9002,
+          "censored_penalty": 9178.6085,
+          "estimated_t0": 559.4341,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.3,
+      "num_observed": 300,
+      "num_unobserved": 700,
+      "t_snap_ms": 670.102,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 140.124,
+      "inference_time_ms": 25.021,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 21249.6983,
+          "observed_sse": 15316.2181,
+          "censored_penalty": 5933.4802,
+          "estimated_t0": 591.5163,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 905,
+          "rank": 2,
+          "loss": 21251.2926,
+          "observed_sse": 15316.9681,
+          "censored_penalty": 5934.3245,
+          "estimated_t0": 591.4471,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 906,
+          "rank": 3,
+          "loss": 21253.3258,
+          "observed_sse": 15317.6209,
+          "censored_penalty": 5935.7049,
+          "estimated_t0": 591.4113,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 31,
+          "rank": 4,
+          "loss": 21253.4475,
+          "observed_sse": 15317.4518,
+          "censored_penalty": 5935.9956,
+          "estimated_t0": 591.2047,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 213,
+          "rank": 5,
+          "loss": 21253.9556,
+          "observed_sse": 15320.2245,
+          "censored_penalty": 5933.7311,
+          "estimated_t0": 591.6034,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 80,
+          "rank": 6,
+          "loss": 21255.9888,
+          "observed_sse": 15319.2148,
+          "censored_penalty": 5936.774,
+          "estimated_t0": 591.1705,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 848,
+          "rank": 7,
+          "loss": 21256.0907,
+          "observed_sse": 15321.4579,
+          "censored_penalty": 5934.6328,
+          "estimated_t0": 591.4821,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 366,
+          "rank": 8,
+          "loss": 21256.3081,
+          "observed_sse": 15319.7297,
+          "censored_penalty": 5936.5784,
+          "estimated_t0": 591.2882,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 686,
+          "rank": 9,
+          "loss": 21256.9057,
+          "observed_sse": 15317.6602,
+          "censored_penalty": 5939.2455,
+          "estimated_t0": 590.9982,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 961,
+          "rank": 10,
+          "loss": 21257.6721,
+          "observed_sse": 15322.7324,
+          "censored_penalty": 5934.9397,
+          "estimated_t0": 591.5788,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.3,
+      "num_observed": 299,
+      "num_unobserved": 701,
+      "t_snap_ms": 670.102,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 138.145,
+      "inference_time_ms": 25.437,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 19826.2823,
+          "observed_sse": 14193.3235,
+          "censored_penalty": 5632.9588,
+          "estimated_t0": 593.4946,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 905,
+          "rank": 2,
+          "loss": 19827.0376,
+          "observed_sse": 14193.3831,
+          "censored_penalty": 5633.6544,
+          "estimated_t0": 593.426,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 213,
+          "rank": 3,
+          "loss": 19827.4124,
+          "observed_sse": 14194.6902,
+          "censored_penalty": 5632.7222,
+          "estimated_t0": 593.584,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 31,
+          "rank": 4,
+          "loss": 19828.2831,
+          "observed_sse": 14193.1357,
+          "censored_penalty": 5635.1474,
+          "estimated_t0": 593.1842,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 848,
+          "rank": 5,
+          "loss": 19828.8301,
+          "observed_sse": 14195.3372,
+          "censored_penalty": 5633.4929,
+          "estimated_t0": 593.4631,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 906,
+          "rank": 6,
+          "loss": 19828.9363,
+          "observed_sse": 14193.9539,
+          "censored_penalty": 5634.9823,
+          "estimated_t0": 593.3902,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 686,
+          "rank": 7,
+          "loss": 19829.5503,
+          "observed_sse": 14191.5633,
+          "censored_penalty": 5637.987,
+          "estimated_t0": 592.9792,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 80,
+          "rank": 8,
+          "loss": 19830.4192,
+          "observed_sse": 14194.5743,
+          "censored_penalty": 5635.8449,
+          "estimated_t0": 593.1503,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 961,
+          "rank": 9,
+          "loss": 19830.8419,
+          "observed_sse": 14196.984,
+          "censored_penalty": 5633.8579,
+          "estimated_t0": 593.5595,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 701,
+          "rank": 10,
+          "loss": 19831.2567,
+          "observed_sse": 14196.5716,
+          "censored_penalty": 5634.6852,
+          "estimated_t0": 593.5241,
+          "hop_distance_to_true_source": 3
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.5,
+      "num_observed": 500,
+      "num_unobserved": 500,
+      "t_snap_ms": 691.959,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 105.162,
+      "inference_time_ms": 28.317,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 15125.9787,
+          "observed_sse": 11042.9058,
+          "censored_penalty": 4083.0729,
+          "estimated_t0": 626.4778,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 905,
+          "rank": 2,
+          "loss": 15127.7323,
+          "observed_sse": 11042.9621,
+          "censored_penalty": 4084.7703,
+          "estimated_t0": 626.4058,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 213,
+          "rank": 3,
+          "loss": 15129.3327,
+          "observed_sse": 11044.8662,
+          "censored_penalty": 4084.4666,
+          "estimated_t0": 626.5606,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 906,
+          "rank": 4,
+          "loss": 15129.4169,
+          "observed_sse": 11043.5721,
+          "censored_penalty": 4085.8448,
+          "estimated_t0": 626.3721,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 848,
+          "rank": 5,
+          "loss": 15130.7684,
+          "observed_sse": 11045.8267,
+          "censored_penalty": 4084.9417,
+          "estimated_t0": 626.4416,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 31,
+          "rank": 6,
+          "loss": 15131.3609,
+          "observed_sse": 11042.3571,
+          "censored_penalty": 4089.0037,
+          "estimated_t0": 626.1545,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 961,
+          "rank": 7,
+          "loss": 15131.8664,
+          "observed_sse": 11046.6413,
+          "censored_penalty": 4085.2251,
+          "estimated_t0": 626.5385,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 418,
+          "rank": 8,
+          "loss": 15131.9621,
+          "observed_sse": 11046.3797,
+          "censored_penalty": 4085.5824,
+          "estimated_t0": 626.5215,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 181,
+          "rank": 9,
+          "loss": 15132.241,
+          "observed_sse": 11048.4718,
+          "censored_penalty": 4083.7692,
+          "estimated_t0": 626.1677,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 686,
+          "rank": 10,
+          "loss": 15132.3126,
+          "observed_sse": 11044.7135,
+          "censored_penalty": 4087.5991,
+          "estimated_t0": 625.9682,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.5,
+      "num_observed": 499,
+      "num_unobserved": 501,
+      "t_snap_ms": 691.959,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 103.907,
+      "inference_time_ms": 28.222,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 14201.5444,
+          "observed_sse": 10276.9377,
+          "censored_penalty": 3924.6066,
+          "estimated_t0": 627.7333,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 905,
+          "rank": 2,
+          "loss": 14202.7422,
+          "observed_sse": 10276.562,
+          "censored_penalty": 3926.1802,
+          "estimated_t0": 627.6616,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 213,
+          "rank": 3,
+          "loss": 14202.8657,
+          "observed_sse": 10277.2315,
+          "censored_penalty": 3925.6342,
+          "estimated_t0": 627.8174,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 848,
+          "rank": 4,
+          "loss": 14203.8372,
+          "observed_sse": 10277.814,
+          "censored_penalty": 3926.0232,
+          "estimated_t0": 627.6987,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 906,
+          "rank": 5,
+          "loss": 14204.3345,
+          "observed_sse": 10277.1148,
+          "censored_penalty": 3927.2197,
+          "estimated_t0": 627.6279,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 181,
+          "rank": 6,
+          "loss": 14205.2066,
+          "observed_sse": 10280.353,
+          "censored_penalty": 3924.8536,
+          "estimated_t0": 627.4249,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 961,
+          "rank": 7,
+          "loss": 14205.2097,
+          "observed_sse": 10278.8628,
+          "censored_penalty": 3926.3469,
+          "estimated_t0": 627.7954,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 686,
+          "rank": 8,
+          "loss": 14205.3175,
+          "observed_sse": 10276.6951,
+          "censored_penalty": 3928.6224,
+          "estimated_t0": 627.2254,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 701,
+          "rank": 9,
+          "loss": 14205.7412,
+          "observed_sse": 10278.7543,
+          "censored_penalty": 3926.9869,
+          "estimated_t0": 627.7614,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 31,
+          "rank": 10,
+          "loss": 14205.7472,
+          "observed_sse": 10275.5141,
+          "censored_penalty": 3930.2331,
+          "estimated_t0": 627.4106,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.8,
+      "num_observed": 800,
+      "num_unobserved": 200,
+      "t_snap_ms": 702.857,
+      "seeder_masked": false,
+      "true_source": 2,
+      "predicted_source": 2,
+      "true_source_rank": 1,
+      "top1_hit": true,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 0,
+      "time_error_ms": 78.999,
+      "inference_time_ms": 21.7,
+      "top_candidates": [
+        {
+          "node_id": 2,
+          "rank": 1,
+          "loss": 10412.1359,
+          "observed_sse": 8046.6957,
+          "censored_penalty": 2365.4401,
+          "estimated_t0": 652.6409,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 31,
+          "rank": 2,
+          "loss": 10412.6771,
+          "observed_sse": 8048.6167,
+          "censored_penalty": 2364.0604,
+          "estimated_t0": 652.3436,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 905,
+          "rank": 3,
+          "loss": 10413.7772,
+          "observed_sse": 8047.0861,
+          "censored_penalty": 2366.691,
+          "estimated_t0": 652.573,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 80,
+          "rank": 4,
+          "loss": 10413.9543,
+          "observed_sse": 8049.4697,
+          "censored_penalty": 2364.4845,
+          "estimated_t0": 652.312,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 366,
+          "rank": 5,
+          "loss": 10414.3735,
+          "observed_sse": 8049.505,
+          "censored_penalty": 2364.8685,
+          "estimated_t0": 652.428,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 213,
+          "rank": 6,
+          "loss": 10415.3521,
+          "observed_sse": 8048.0603,
+          "censored_penalty": 2367.2919,
+          "estimated_t0": 652.7253,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 906,
+          "rank": 7,
+          "loss": 10415.5655,
+          "observed_sse": 8047.6149,
+          "censored_penalty": 2367.9506,
+          "estimated_t0": 652.5409,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 418,
+          "rank": 8,
+          "loss": 10415.7679,
+          "observed_sse": 8049.5555,
+          "censored_penalty": 2366.2123,
+          "estimated_t0": 652.6928,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 58,
+          "rank": 9,
+          "loss": 10415.9873,
+          "observed_sse": 8049.7086,
+          "censored_penalty": 2366.2787,
+          "estimated_t0": 652.5193,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 713,
+          "rank": 10,
+          "loss": 10416.2588,
+          "observed_sse": 8050.8041,
+          "censored_penalty": 2365.4546,
+          "estimated_t0": 652.7186,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    },
+    {
+      "target_block": "B3",
+      "coverage_fraction": 0.8,
+      "num_observed": 799,
+      "num_unobserved": 201,
+      "t_snap_ms": 702.857,
+      "seeder_masked": true,
+      "true_source": 2,
+      "predicted_source": 31,
+      "true_source_rank": 2,
+      "top1_hit": false,
+      "top3_hit": true,
+      "top5_hit": true,
+      "hop_error": 2,
+      "time_error_ms": 78.479,
+      "inference_time_ms": 20.843,
+      "top_candidates": [
+        {
+          "node_id": 31,
+          "rank": 1,
+          "loss": 9810.1637,
+          "observed_sse": 7524.3206,
+          "censored_penalty": 2285.843,
+          "estimated_t0": 653.1608,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 2,
+          "rank": 2,
+          "loss": 9810.4286,
+          "observed_sse": 7523.008,
+          "censored_penalty": 2287.4206,
+          "estimated_t0": 653.4577,
+          "hop_distance_to_true_source": 0
+        },
+        {
+          "node_id": 80,
+          "rank": 3,
+          "loss": 9811.2401,
+          "observed_sse": 7525.0343,
+          "censored_penalty": 2286.2058,
+          "estimated_t0": 653.1294,
+          "hop_distance_to_true_source": 3
+        },
+        {
+          "node_id": 905,
+          "rank": 4,
+          "loss": 9811.6485,
+          "observed_sse": 7523.1113,
+          "censored_penalty": 2288.5372,
+          "estimated_t0": 653.39,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 366,
+          "rank": 5,
+          "loss": 9812.0405,
+          "observed_sse": 7525.3534,
+          "censored_penalty": 2286.6871,
+          "estimated_t0": 653.2452,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 213,
+          "rank": 6,
+          "loss": 9812.113,
+          "observed_sse": 7523.2855,
+          "censored_penalty": 2288.8275,
+          "estimated_t0": 653.543,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 413,
+          "rank": 7,
+          "loss": 9812.1895,
+          "observed_sse": 7526.5838,
+          "censored_penalty": 2285.6057,
+          "estimated_t0": 652.7267,
+          "hop_distance_to_true_source": 4
+        },
+        {
+          "node_id": 484,
+          "rank": 8,
+          "loss": 9812.516,
+          "observed_sse": 7528.5804,
+          "censored_penalty": 2283.9355,
+          "estimated_t0": 653.1903,
+          "hop_distance_to_true_source": 1
+        },
+        {
+          "node_id": 686,
+          "rank": 9,
+          "loss": 9812.7297,
+          "observed_sse": 7524.0085,
+          "censored_penalty": 2288.7211,
+          "estimated_t0": 652.9631,
+          "hop_distance_to_true_source": 2
+        },
+        {
+          "node_id": 848,
+          "rank": 10,
+          "loss": 9812.9516,
+          "observed_sse": 7523.6738,
+          "censored_penalty": 2289.2778,
+          "estimated_t0": 653.4248,
+          "hop_distance_to_true_source": 2
+        }
+      ]
+    }
+  ]
+}
