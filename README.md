@@ -1,5 +1,11 @@
-Bitcoin Core integration/staging tree
-=====================================
+Bitcoin Core (TxProbe & Fork Attribution Probe Patches)
+========================================================
+
+> [!NOTE]
+> This repository is a specialized fork of **Bitcoin Core** patched for **TxProbe** topology reconnaissance and **Passive Fork Attribution Probe** monitoring.
+>
+> - **Research Framework & Source Localization Engines**: See the dedicated repository [TxProbe-Seeder](../TxProbe-Seeder).
+> - **C++ Patches Documentation**: See [PATCHES.md](PATCHES.md) for details on all modifications, flags (`-txprobelogfile`, `-txprobedisableblockrelay`), and RPCs.
 
 https://bitcoincore.org
 

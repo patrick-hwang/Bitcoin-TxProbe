@@ -32,6 +32,9 @@ session-variable-notes.md
 opencode.json
 package-lock.json
 package.json
+development_logs/
+results/
+results-regtest/
 *.log
 a temporary note.txt
 
